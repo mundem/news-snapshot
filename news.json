@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 2, 2026 at 7:37 AM SGT",
+  "updated": "Dec 3, 2026 at 7:48 AM SGT",
   "sections": [
     {
       "id": "finance",
@@ -7,38 +7,38 @@
       "items": [
         {
           "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-          "summary": "Warren Buffett, the billionaire sage of investing and former chairman of Berkshire Hathaway, dies at age 96. Known as the \"Oracle of Omaha,\" he was one of the world's richest and most respected…",
-          "date": "Dec 1",
+          "summary": "Warren Buffett, the billionaire sage of investing, dies at age 96. An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors. (Dec 2)",
+          "date": "Dec 2",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
         },
         {
+          "title": "What happens to Berkshire’s ‘enormous’ cash pile after Warren Buffett’s death? Perhaps something he long avoided.",
+          "summary": "What happens to Berkshire’s ‘enormous’ cash pile after Warren Buffett’s death? Perhaps something he long avoided. Berkshire’s biggest post-Buffett shift could be paying a dividend. (Dec 2)",
+          "date": "Dec 2",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/what-happens-to-berkshires-enormous-cash-pile-after-warren-buffetts-death-perhaps-something-he-long-avoided-eba7bb51?mod=mw_rss_topstories"
+        },
+        {
           "title": "China restricts exports of humanoid robots — and underlying tech",
-          "summary": "China restricts exports of humanoid robots and underlying tech. The controls focus on the most powerful robots as part of latest measures to limit the country's tech from going overseas.",
-          "date": "Dec 1",
+          "summary": "China restricts exports of humanoid robots — and underlying tech. The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from…",
+          "date": "Dec 2",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
         },
         {
-          "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-          "summary": "Treasury yields and oil prices are surging. This time the rise could actually signal good news for the economy.",
-          "date": "Dec 1",
+          "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday",
+          "summary": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday. Rules around access to advanced U.S. chips have been debated for years, and Huang’s testimony could drive momentum…",
+          "date": "Dec 2",
           "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories"
+          "url": "https://www.marketwatch.com/story/whats-at-stake-as-nvidia-ceo-jensen-huang-faces-public-senate-grilling-on-thursday-fa83a16e?mod=mw_rss_topstories"
         },
         {
-          "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
-          "summary": "Nvidia CEO Jensen Huang tells lawmakers the company didn’t believe its restricted chips would go to China. In a closed-door House interview, he also says the government didn’t warn him about a…",
-          "date": "Dec 1",
+          "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
+          "summary": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth. Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade.…",
+          "date": "Dec 2",
           "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Amazon turns to a dot-com-era financing move to fund its AI push",
-          "summary": "Amazon turns to a dot-com-era financing move to fund its AI push. The company plans to raise as much as $15 billion through the issuance of convertible notes.",
-          "date": "Dec 1",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02?mod=mw_rss_topstories"
+          "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories"
         }
       ]
     },
@@ -47,39 +47,39 @@
       "title": "AI & Tech",
       "items": [
         {
-          "title": "Congress passed a giant infrastructure bill",
-          "summary": "Congress passed a giant infrastructure bill that overhauls how the US builds energy infrastructure. The Bipartisan American Affordability bill cleared the House and President Donald Trump is expected…",
-          "date": "Dec 1",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers"
+          "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+          "summary": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals. Jensen Huang has admitted Nvidia chips were smuggled into restricted markets.",
+          "date": "Dec 2",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/"
         },
         {
-          "title": "Jensen Huang’s congressional gauntlet is just getting started",
-          "summary": "Jensen Huang’s congressional gauntlet is just getting started. Nvidia's newly reinstated CEO began a blockbuster week on Capitol Hill in chaos, swarmed by reporters as he entered the Rayburn House…",
-          "date": "Dec 1",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill"
-        },
-        {
-          "title": "Google will allow you to opt out of AI training without losing your search history",
-          "summary": "Google will allow you to opt out of AI training without losing your search history. The company is rolling out a new setting that lets users block its AI models from training on their activity…",
-          "date": "Dec 1",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
-        },
-        {
-          "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-          "summary": "Forget the hyperbole. Here's what Anthropic's encryption paper really means. The new algorithm is wildly impractical but matters anyway.",
-          "date": "Dec 1",
+          "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+          "summary": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost. Google's voice models are finally getting the Gemini 4 treatment.",
+          "date": "Dec 2",
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
+          "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
         },
         {
-          "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-          "summary": "Google reportedly plans to ‘fundamentally shift’ Search with AI. The company plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf.",
-          "date": "Dec 1",
+          "title": "How new materials can beat copper for internal chip wiring",
+          "summary": "How new materials can beat copper for internal chip wiring. Wiring connections between transistors is a major bottleneck on chip performance.",
+          "date": "Dec 2",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/"
+        },
+        {
+          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+          "summary": "Google says its new Gemini 4 voice model is faster — and can speak before you do. Google is launching Gemini 4 Live, responding three times faster than the previous generation.",
+          "date": "Dec 2",
           "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+        },
+        {
+          "title": "You can now hail a robotaxi through Uber in Las Vegas",
+          "summary": "You can now hail a robotaxi through Uber in Las Vegas. The robotaxis join those from Zoox and Waymo on the streets of Sin City.",
+          "date": "Dec 2",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/"
         }
       ]
     },
@@ -88,39 +88,39 @@
       "title": "World News",
       "items": [
         {
-          "title": "UK ambassador's residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
-          "summary": "Russia's drone and missile attacks on Kyiv and other Ukrainian cities killed six people, wounded dozens, and damaged the UK ambassador's residence. (Dec 1)",
-          "date": "Dec 1",
+          "title": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say",
+          "summary": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say. As another winter approaches, Russia has stepped up its attacks on population centers, energy…",
+          "date": "Dec 2",
           "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/uk-ambassadors-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-and-missiles"
+          "url": "https://www.pbs.org/newshour/world/russian-attacks-in-the-cities-of-kyiv-and-kharkiv-kill-a-total-of-14-people-ukrainian-officials-say"
         },
         {
-          "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
-          "summary": "More than 220 migrants died after a boat capsized off Mauritania in the latest tragedy on the dangerous migration route to Spain's Canary Islands. (Dec 1)",
-          "date": "Dec 1",
+          "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+          "summary": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say. Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile…",
+          "date": "Dec 2",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Rubio warns Ukraine war risks spreading into other countries",
+          "summary": "Rubio warns Ukraine war risks spreading into other countries. The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be…",
+          "date": "Dec 2",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+          "summary": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea. Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
+          "date": "Dec 2",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Estonia closes border with Russia after officials blame Moscow for acts of sabotage",
-          "summary": "Estonia has indefinitely closed its border with Russia after officials blamed Moscow for acts of sabotage targeting its defense industry. (Dec 1)",
+          "summary": "Estonia closes border with Russia after officials blame Moscow for acts of sabotage. Estonia has indefinitely closed its border with Russia following acts of sabotage targeting its defense industry.",
           "date": "Dec 1",
           "source": "PBS NewsHour",
           "url": "https://www.pbs.org/newshour/world/estonia-closes-border-with-russia-after-officials-blame-moscow-for-acts-of-sabotage"
-        },
-        {
-          "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-          "summary": "The UN says Israel and Hezbollah may have committed war crimes in the Lebanon conflict; Israel rejects the report as biased. (Dec 1)",
-          "date": "Dec 1",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "A new vaccine being tested in Congo aims to halt the spread of Ebola, which has killed more than 6,000 people",
-          "summary": "A new vaccine being tested in Congo aims to halt the spread of Ebola, which has killed more than 6,000 people. First participants were vaccinated in Bunia. (Dec 1)",
-          "date": "Dec 1",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/science/a-new-vaccine-being-tested-in-congo-aims-to-halt-the-spread-of-ebola-which-has-killed-more-than-6000-people"
         }
       ]
     }
