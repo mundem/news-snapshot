@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 3, 2026 at 7:48 AM SGT",
+  "updated": "Dec 4, 2026 at 7:37 AM SGT",
   "sections": [
     {
       "id": "finance",
@@ -13,11 +13,18 @@
           "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
         },
         {
-          "title": "What happens to Berkshire’s ‘enormous’ cash pile after Warren Buffett’s death? Perhaps something he long avoided.",
-          "summary": "What happens to Berkshire’s ‘enormous’ cash pile after Warren Buffett’s death? Perhaps something he long avoided. Berkshire’s biggest post-Buffett shift could be paying a dividend. (Dec 2)",
-          "date": "Dec 2",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/what-happens-to-berkshires-enormous-cash-pile-after-warren-buffetts-death-perhaps-something-he-long-avoided-eba7bb51?mod=mw_rss_topstories"
+          "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+          "summary": "Gold jumps almost 3% as bitcoin slides on latest encryption panic. Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption…",
+          "date": "Dec 3",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
+        },
+        {
+          "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+          "summary": "Major crypto political donors lend Trump Media $450 million to help repay debt. Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to…",
+          "date": "Dec 3",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html"
         },
         {
           "title": "China restricts exports of humanoid robots — and underlying tech",
@@ -27,18 +34,11 @@
           "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
         },
         {
-          "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday",
-          "summary": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday. Rules around access to advanced U.S. chips have been debated for years, and Huang’s testimony could drive momentum…",
-          "date": "Dec 2",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/whats-at-stake-as-nvidia-ceo-jensen-huang-faces-public-senate-grilling-on-thursday-fa83a16e?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
-          "summary": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth. Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade.…",
-          "date": "Dec 2",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories"
+          "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+          "summary": "Regulator wants to rein in prediction markets' incentive programs, marketing practices. It’s the latest move by the Commodity Futures Trading Commission to rein in prediction markets, even as it…",
+          "date": "Dec 3",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html"
         }
       ]
     },
@@ -47,39 +47,39 @@
       "title": "AI & Tech",
       "items": [
         {
-          "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
-          "summary": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals. Jensen Huang has admitted Nvidia chips were smuggled into restricted markets.",
-          "date": "Dec 2",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/"
-        },
-        {
-          "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-          "summary": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost. Google's voice models are finally getting the Gemini 4 treatment.",
-          "date": "Dec 2",
+          "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+          "summary": "The NSA advises an immediate transition to quantum-safe cryptography. The agency outlines six steps to prepare for post-quantum encryption while securing current systems. (Ars Technica)",
+          "date": "Dec 3",
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+          "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/"
         },
         {
-          "title": "How new materials can beat copper for internal chip wiring",
-          "summary": "How new materials can beat copper for internal chip wiring. Wiring connections between transistors is a major bottleneck on chip performance.",
-          "date": "Dec 2",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/"
-        },
-        {
-          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-          "summary": "Google says its new Gemini 4 voice model is faster — and can speak before you do. Google is launching Gemini 4 Live, responding three times faster than the previous generation.",
-          "date": "Dec 2",
+          "title": "9 big moments from Jensen Huang’s hearing",
+          "summary": "Nvidia CEO Jensen Huang faced a Senate Banking Committee hearing on national security concerns, AI chip smuggling to China, and other issues. Lawmakers questioned him for around three hours. (The…",
+          "date": "Dec 3",
           "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+          "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"
         },
         {
-          "title": "You can now hail a robotaxi through Uber in Las Vegas",
-          "summary": "You can now hail a robotaxi through Uber in Las Vegas. The robotaxis join those from Zoox and Waymo on the streets of Sin City.",
-          "date": "Dec 2",
+          "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+          "summary": "OpenAI faces a human rights complaint at the United Nations over climate pollution and harms from energy-hungry AI data centers. (The Verge)",
+          "date": "Dec 3",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+        },
+        {
+          "title": "Rumors of the encryption AI apocalypse keep coming",
+          "summary": "Warnings about AI breaking encryption have grown dire, with Cloudflare's CEO urging people not to underestimate the threat. Some posts claim it could be the end for Bitcoin. (The Verge)",
+          "date": "Dec 3",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
+        },
+        {
+          "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+          "summary": "Amazon has tightened safety rules for AI-powered toys after some taught children about knives and sex. The toys now require pre-approval and content filtering. (Ars Technica)",
+          "date": "Dec 3",
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/"
+          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
         }
       ]
     },
@@ -88,39 +88,39 @@
       "title": "World News",
       "items": [
         {
+          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "summary": "Russia strikes a shopping centre in Kyiv as a wave of deadly drone and missile attacks overwhelms air defences and causes chaos and bloodshed in the Ukrainian capital. (BBC News)",
+          "date": "Dec 3",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "U.S. general says 500 troops could deploy to Gaza within 60 days, and other Middle East news",
+          "summary": "A U.S. general leading the international force to demilitarize the Gaza Strip says roughly 500 troops could deploy within the next 60 days. (PBS NewsHour)",
+          "date": "Dec 3",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/u-s-general-says-500-troops-could-deploy-to-gaza-within-60-days-and-other-middle-east-news"
+        },
+        {
           "title": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say",
-          "summary": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say. As another winter approaches, Russia has stepped up its attacks on population centers, energy…",
+          "summary": "Russian attacks on the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say, as Moscow steps up strikes on population centers ahead of winter. (PBS NewsHour)",
           "date": "Dec 2",
           "source": "PBS NewsHour",
           "url": "https://www.pbs.org/newshour/world/russian-attacks-in-the-cities-of-kyiv-and-kharkiv-kill-a-total-of-14-people-ukrainian-officials-say"
         },
         {
-          "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-          "summary": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say. Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile…",
+          "title": "Xi and Kim agree to deepen cooperation between China and North Korea",
+          "summary": "Xi and Kim agree to deepen cooperation between China and North Korea, as relations have warmed in recent months while Kim strengthened ties with Russia. (PBS NewsHour)",
           "date": "Dec 2",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Rubio warns Ukraine war risks spreading into other countries",
-          "summary": "Rubio warns Ukraine war risks spreading into other countries. The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be…",
-          "date": "Dec 2",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-          "summary": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea. Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
-          "date": "Dec 2",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Estonia closes border with Russia after officials blame Moscow for acts of sabotage",
-          "summary": "Estonia closes border with Russia after officials blame Moscow for acts of sabotage. Estonia has indefinitely closed its border with Russia following acts of sabotage targeting its defense industry.",
-          "date": "Dec 1",
           "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/estonia-closes-border-with-russia-after-officials-blame-moscow-for-acts-of-sabotage"
+          "url": "https://www.pbs.org/newshour/world/xi-and-kim-agree-to-deepen-cooperation-between-china-and-north-korea"
+        },
+        {
+          "title": "What we know about the Senegal migrant boat tragedy",
+          "summary": "More than 100 people are feared to have died after an overcrowded migrant boat from Senegal ran aground, part of a record number of arrivals in Spain's Canary Islands. (BBC News)",
+          "date": "Dec 3",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
