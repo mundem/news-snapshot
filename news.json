@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 7, 2026 at 6:41 AM SGT",
+  "updated": "Dec 8, 2026 at 6:56 AM SGT",
   "sections": [
     {
       "id": "finance",
@@ -13,32 +13,32 @@
           "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
         },
         {
-          "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
-          "summary": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates. AI’s giant role in markets and the economy mean it has big implications on the job market, inflation and…",
-          "date": "Dec 6",
+          "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
+          "summary": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors. Analysts will be looking out for additional risk factors and financial disclosures on Wednesday. (Dec 7)",
+          "date": "Dec 7",
           "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories"
+          "url": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories"
         },
         {
-          "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-          "summary": "Major crypto political donors lend Trump Media $450 million to help repay debt. Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to…",
-          "date": "Dec 3",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html"
-        },
-        {
-          "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-          "summary": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses. A new measure signed into law by President Donald Trump could speed up the federal permitting…",
-          "date": "Dec 5",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
-        },
-        {
-          "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
-          "summary": "Don’t sleep on the stock market today. Trading will go on for 23 hours. MarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors. (Dec 6)",
-          "date": "Dec 6",
+          "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+          "summary": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings. Micron’s stock is falling Monday as the AI trade comes under pressure. (Dec 7)",
+          "date": "Dec 7",
           "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories"
+          "url": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories"
+        },
+        {
+          "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+          "summary": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’. Modern China's first generation of entrepreneurs face a business transition test. (Dec 7)",
+          "date": "Dec 7",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html"
+        },
+        {
+          "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
+          "summary": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’. Tesla’s shareholders were not willing to accept terms that undervalued it. (Dec 7)",
+          "date": "Dec 7",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories"
         }
       ]
     },
@@ -47,39 +47,39 @@
       "title": "AI & Tech",
       "items": [
         {
-          "title": "US official: China tested a new kind of space weapon nobody else has",
-          "summary": "US official: China tested a new kind of space weapon nobody else has. \"China appears to have done something the United States has not done.\" (Dec 5)",
-          "date": "Dec 5",
+          "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+          "summary": "AI’s cryptography scare exposed a communication problem that isn’t going away. The story highlights ongoing issues in how cryptography and AI developments are communicated.",
+          "date": "Dec 7",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+        },
+        {
+          "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+          "summary": "The Download: OpenAI’s chief scientist has an AI slowdown plan. Jakub Pachocki calls for establishing a stopping point amid growing concerns about AI’s future.",
+          "date": "Dec 7",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/"
+        },
+        {
+          "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+          "summary": "OpenAI’s chief scientist: “We must establish a stopping point”. Jakub Pachocki expresses increasing worry about entering an uncontrolled AI arms race.",
+          "date": "Dec 7",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+        },
+        {
+          "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+          "summary": "Nvidia, Microsoft, and OpenAI team up to connect AI agents. The companies are backing a new initiative to connect AI agents across different platforms.",
+          "date": "Dec 7",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+        },
+        {
+          "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+          "summary": "Tidal is getting rid of 29 million AI songs nobody asked for. The platform reports that about 85,000 AI-generated songs are added daily, with 96% never listened to.",
+          "date": "Dec 7",
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
-        },
-        {
-          "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-          "summary": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography. The companies released a joint statement on flaws identified in the cryptography underlying internet security. (Dec 5)",
-          "date": "Dec 5",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
-        },
-        {
-          "title": "Apple could build an App Store for AI agents",
-          "summary": "Apple could build an App Store for AI agents. The company is racing to turn Siri into a fully agentic AI chatbot and integrate it with third-party services. (Dec 6)",
-          "date": "Dec 6",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
-        },
-        {
-          "title": "Chrome will stop trusting popular HTTPS certificates in March",
-          "summary": "Chrome will stop trusting popular HTTPS certificates in March. Google is accelerating its move to post-quantum HTTPS. (Dec 4)",
-          "date": "Dec 4",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
-        },
-        {
-          "title": "YouTube is demonetizing AI music",
-          "summary": "YouTube is demonetizing AI music. The move follows other streaming platforms taking steps to remove most fully AI-generated music. (Dec 6)",
-          "date": "Dec 6",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+          "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/"
         }
       ]
     },
@@ -88,20 +88,6 @@
       "title": "World News",
       "items": [
         {
-          "title": "Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza",
-          "summary": "Israeli airstrike kills Hamas' military chief Nafiz Sobaih and 3 senior commanders in Gaza. He was the third leader of Hamas' military wing killed by Israel since Yahya Sinwar was struck in October…",
-          "date": "Dec 6",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza"
-        },
-        {
-          "title": "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-          "summary": "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis. The strike on Faisaliah Tower in Riyadh came a day after the Houthis threatened to hit the building as well as…",
-          "date": "Dec 6",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis"
-        },
-        {
           "title": "Israeli opposition leader Eisenkot says he has formed a new government for parliament approval",
           "summary": "Israeli opposition leader Eisenkot says he has formed a new government for parliament approval. The Knesset will vote in the coming days on approval of the government, followed by swearing-in and an…",
           "date": "Dec 6",
@@ -109,18 +95,32 @@
           "url": "https://www.pbs.org/newshour/world/israeli-opposition-leader-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval"
         },
         {
-          "title": "Gambian president wins third term in tight election",
-          "summary": "Gambian president wins third term in tight election. Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
-          "date": "Dec 6",
+          "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+          "summary": "Eisenkot's plan could make him Israel's next PM - but it's a gamble. The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
+          "date": "Dec 7",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-          "summary": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief. The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's…",
+          "title": "Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza",
+          "summary": "Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza. Nafiz Sobaih was the third leader of Hamas' military wing killed by Israel since the militant group's longtime leader…",
           "date": "Dec 6",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss"
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza"
+        },
+        {
+          "title": "Britain to supply Ukraine with more long-range missiles, Burnham says during Zelenskyy visit",
+          "summary": "Britain to supply Ukraine with more long-range missiles, Burnham says during Zelenskyy visit. Ukrainian President Volodymyr Zelenskyy was in Britain for talks with Prime Minister Andy Burnham on…",
+          "date": "Dec 7",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-says-during-zelenskyy-visit"
+        },
+        {
+          "title": "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+          "summary": "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis. The strike on Faisaliah Tower in Riyadh came a day after the Houthis threatened to hit the building as well as…",
+          "date": "Dec 6",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis"
         }
       ]
     }
