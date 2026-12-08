@@ -1,44 +1,44 @@
 {
-  "updated": "Dec 8, 2026 at 6:56 AM SGT",
+  "updated": "Dec 9, 2026 at 6:52 AM SGT",
   "sections": [
     {
       "id": "finance",
       "title": "Finance & Markets",
       "items": [
         {
-          "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-          "summary": "Warren Buffett, the billionaire sage of investing, dies at age 96. An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors. (Dec 2)",
-          "date": "Dec 2",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
-        },
-        {
-          "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
-          "summary": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors. Analysts will be looking out for additional risk factors and financial disclosures on Wednesday. (Dec 7)",
-          "date": "Dec 7",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
-          "summary": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings. Micron’s stock is falling Monday as the AI trade comes under pressure. (Dec 7)",
-          "date": "Dec 7",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories"
-        },
-        {
-          "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-          "summary": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’. Modern China's first generation of entrepreneurs face a business transition test. (Dec 7)",
+          "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+          "summary": "The Fed's looming interest rate increase is the easy part. What comes next will be harder. Raising rates might be the easiest decision the Fed will have to make for a while. (Dec 7)",
           "date": "Dec 7",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html"
+          "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
         },
         {
-          "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
-          "summary": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’. Tesla’s shareholders were not willing to accept terms that undervalued it. (Dec 7)",
-          "date": "Dec 7",
+          "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+          "summary": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company. The move comes amid fixation on who may have violated U.S. export-control rules. (Dec 8)",
+          "date": "Dec 8",
           "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories"
+          "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories"
+        },
+        {
+          "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+          "summary": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter. The tech sector has plunged amid scrutiny of Nvidia, chip smuggling and the AI trade. (Dec 8)",
+          "date": "Dec 8",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories"
+        },
+        {
+          "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
+          "summary": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why. Stocks rose on Tuesday, but a look under the hood shows why this bounce looks so tentative. (Dec 8)",
+          "date": "Dec 8",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories"
+        },
+        {
+          "title": "Has inflation peaked? This bond giant says yes.",
+          "summary": "Has inflation peaked? This bond giant says yes. Pimco has made a bold contrarian call. Here’s what investors need to consider. (Dec 8)",
+          "date": "Dec 8",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories"
         }
       ]
     },
@@ -47,39 +47,39 @@
       "title": "AI & Tech",
       "items": [
         {
-          "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-          "summary": "AI’s cryptography scare exposed a communication problem that isn’t going away. The story highlights ongoing issues in how cryptography and AI developments are communicated.",
-          "date": "Dec 7",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
-        },
-        {
-          "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-          "summary": "The Download: OpenAI’s chief scientist has an AI slowdown plan. Jakub Pachocki calls for establishing a stopping point amid growing concerns about AI’s future.",
-          "date": "Dec 7",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/"
-        },
-        {
-          "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-          "summary": "OpenAI’s chief scientist: “We must establish a stopping point”. Jakub Pachocki expresses increasing worry about entering an uncontrolled AI arms race.",
-          "date": "Dec 7",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
-        },
-        {
-          "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-          "summary": "Nvidia, Microsoft, and OpenAI team up to connect AI agents. The companies are backing a new initiative to connect AI agents across different platforms.",
-          "date": "Dec 7",
+          "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+          "summary": "Anthropic blocks Claude from cybersecurity research that could crack encryption. The company is updating its usage policy to prevent developing new ways to break cryptography, the backbone of…",
+          "date": "Dec 8",
           "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
         },
         {
-          "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
-          "summary": "Tidal is getting rid of 29 million AI songs nobody asked for. The platform reports that about 85,000 AI-generated songs are added daily, with 96% never listened to.",
-          "date": "Dec 7",
+          "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+          "summary": "Microsoft president says AI models converse using \"language\" humans don't understand. The executive floated pre-release testing or halting of models deemed too dangerous.",
+          "date": "Dec 8",
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/"
+          "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
+        },
+        {
+          "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+          "summary": "New York Times sues SpaceX to stop Grok from stealing news in real time. The NYT wants all Grok models trained on its articles destroyed.",
+          "date": "Dec 8",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
+        },
+        {
+          "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+          "summary": "DOJ links Megaspeed to alleged Nvidia chip smuggling. The US Department of Justice claims a Chinese tech executive worked to divert Nvidia's powerful AI chips to China.",
+          "date": "Dec 8",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+        },
+        {
+          "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+          "summary": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it. Microsoft President Brad Smith warned that humanity has collectively lost control over the AI created and…",
+          "date": "Dec 8",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
         }
       ]
     },
@@ -88,39 +88,39 @@
       "title": "World News",
       "items": [
         {
-          "title": "Israeli opposition leader Eisenkot says he has formed a new government for parliament approval",
-          "summary": "Israeli opposition leader Eisenkot says he has formed a new government for parliament approval. The Knesset will vote in the coming days on approval of the government, followed by swearing-in and an…",
-          "date": "Dec 6",
+          "title": "A far-right party will lead a German state for the 1st time since the Nazi era",
+          "summary": "A far-right party will lead a German state for the 1st time since the Nazi era. Regional lawmakers have voted for the Alternative for Germany party's candidate Ulrich Siegmund to be the governor of…",
+          "date": "Dec 8",
           "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/israeli-opposition-leader-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval"
+          "url": "https://www.pbs.org/newshour/world/a-far-right-party-will-lead-a-german-state-for-the-1st-time-since-the-nazi-era"
         },
         {
-          "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-          "summary": "Eisenkot's plan could make him Israel's next PM - but it's a gamble. The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
-          "date": "Dec 7",
+          "title": "Far right takes power in German state for first time since World War Two",
+          "summary": "Far right takes power in German state for first time since World War Two. Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.…",
+          "date": "Dec 8",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza",
-          "summary": "Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza. Nafiz Sobaih was the third leader of Hamas' military wing killed by Israel since the militant group's longtime leader…",
-          "date": "Dec 6",
+          "title": "Zelenskyy urges U.S. to pressure Russia after Trump threatens to cut aid to Ukraine",
+          "summary": "Zelenskyy urges U.S. to pressure Russia after Trump threatens to cut aid to Ukraine. The Ukrainian government relies on U.S.-made weapons and intelligence as it fends off Russia's invasion. (PBS…",
+          "date": "Dec 8",
           "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza"
+          "url": "https://www.pbs.org/newshour/world/zelenskyy-urges-u-s-to-pressure-russia-after-trump-threatens-to-cut-aid-to-ukraine"
         },
         {
-          "title": "Britain to supply Ukraine with more long-range missiles, Burnham says during Zelenskyy visit",
-          "summary": "Britain to supply Ukraine with more long-range missiles, Burnham says during Zelenskyy visit. Ukrainian President Volodymyr Zelenskyy was in Britain for talks with Prime Minister Andy Burnham on…",
-          "date": "Dec 7",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-says-during-zelenskyy-visit"
+          "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+          "summary": "Estonia questions whether Nato ready to fend off Russian threat by 2030. Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030. (BBC News)",
+          "date": "Dec 8",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-          "summary": "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis. The strike on Faisaliah Tower in Riyadh came a day after the Houthis threatened to hit the building as well as…",
-          "date": "Dec 6",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis"
+          "title": "World on borrowed time with AI safety, Microsoft warns",
+          "summary": "World on borrowed time with AI safety, Microsoft warns. Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting. (BBC News)",
+          "date": "Dec 8",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
