@@ -1,44 +1,44 @@
 {
-  "updated": "Dec 9, 2026 at 6:52 AM SGT",
+  "updated": "Dec 10, 2026 at 7:05 AM SGT",
   "sections": [
     {
       "id": "finance",
       "title": "Finance & Markets",
       "items": [
         {
-          "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-          "summary": "The Fed's looming interest rate increase is the easy part. What comes next will be harder. Raising rates might be the easiest decision the Fed will have to make for a while. (Dec 7)",
-          "date": "Dec 7",
+          "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+          "summary": "The Federal Reserve delivered a quarter-percentage-point rate increase on Wednesday. Key takeaways from the decision and Warsh's press conference highlight the central bank's outlook.",
+          "date": "Dec 9",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
+          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
         },
         {
-          "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-          "summary": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company. The move comes amid fixation on who may have violated U.S. export-control rules. (Dec 8)",
-          "date": "Dec 8",
+          "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+          "summary": "The Fed raised rates for the second time in four months. It may take three more hikes to bring stubborn U.S. inflation under control.",
+          "date": "Dec 9",
           "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories"
+          "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories"
         },
         {
-          "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
-          "summary": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter. The tech sector has plunged amid scrutiny of Nvidia, chip smuggling and the AI trade. (Dec 8)",
-          "date": "Dec 8",
+          "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
+          "summary": "Stocks staged a late comeback and the S&P 500 closed slightly higher even after the Federal Reserve warned of additional rate hikes in coming months.",
+          "date": "Dec 9",
           "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories"
+          "url": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories"
         },
         {
-          "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
-          "summary": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why. Stocks rose on Tuesday, but a look under the hood shows why this bounce looks so tentative. (Dec 8)",
-          "date": "Dec 8",
+          "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+          "summary": "Broadcom’s stock rises after the chip maker forecast revenue to double, following 245% growth in AI chip revenue last quarter.",
+          "date": "Dec 9",
           "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories"
+          "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories"
         },
         {
-          "title": "Has inflation peaked? This bond giant says yes.",
-          "summary": "Has inflation peaked? This bond giant says yes. Pimco has made a bold contrarian call. Here’s what investors need to consider. (Dec 8)",
-          "date": "Dec 8",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories"
+          "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+          "summary": "Jensen Huang’s Nvidia spotlight hides a bigger shift in the U.S.-China tech race. China spent over $5 trillion on industrial policy from 2019-2024, more than five times the U.S.",
+          "date": "Dec 9",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
         }
       ]
     },
@@ -47,39 +47,39 @@
       "title": "AI & Tech",
       "items": [
         {
-          "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-          "summary": "Anthropic blocks Claude from cybersecurity research that could crack encryption. The company is updating its usage policy to prevent developing new ways to break cryptography, the backbone of…",
-          "date": "Dec 8",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+          "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+          "summary": "A landmark 2025 report forecast AI doom by 2030. MIT Technology Review checks whether its predictions are on track. (Dec 9)",
+          "date": "Dec 9",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
         },
         {
-          "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-          "summary": "Microsoft president says AI models converse using \"language\" humans don't understand. The executive floated pre-release testing or halting of models deemed too dangerous.",
-          "date": "Dec 8",
+          "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+          "summary": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China. First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps. (Dec 9)",
+          "date": "Dec 9",
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
+          "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"
         },
         {
-          "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-          "summary": "New York Times sues SpaceX to stop Grok from stealing news in real time. The NYT wants all Grok models trained on its articles destroyed.",
+          "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+          "summary": "The creator of Pokémon Go has built an AI model called Vega that turns photos and sensor data into accurate 3D maps of the real world faster than before. (Dec 8)",
           "date": "Dec 8",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+        },
+        {
+          "title": "Google will spin up quantum computer at MIT in 2028",
+          "summary": "Google will spin up a quantum computer at MIT in 2028. The company is being paid to build and operate it. (Dec 9)",
+          "date": "Dec 9",
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
+          "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/"
         },
         {
-          "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-          "summary": "DOJ links Megaspeed to alleged Nvidia chip smuggling. The US Department of Justice claims a Chinese tech executive worked to divert Nvidia's powerful AI chips to China.",
-          "date": "Dec 8",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
-        },
-        {
-          "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-          "summary": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it. Microsoft President Brad Smith warned that humanity has collectively lost control over the AI created and…",
-          "date": "Dec 8",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+          "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
+          "summary": "The catastrophic New Glenn failure appears to have transformed Blue Origin. The sleeping giant of the US space industry may have finally awoken. (Dec 9)",
+          "date": "Dec 9",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/"
         }
       ]
     },
@@ -88,39 +88,39 @@
       "title": "World News",
       "items": [
         {
-          "title": "A far-right party will lead a German state for the 1st time since the Nazi era",
-          "summary": "A far-right party will lead a German state for the 1st time since the Nazi era. Regional lawmakers have voted for the Alternative for Germany party's candidate Ulrich Siegmund to be the governor of…",
+          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "summary": "Federal Reserve hikes US interest rate and signals further rises likely in 2027. It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay…",
+          "date": "Dec 9",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "As space weapons fuel a new arms race, Chinese test alarms U.S.",
+          "summary": "As space weapons fuel a new arms race, Chinese test alarms U.S. The Chinese government is believed to be testing a space-based weapon system that could potentially threaten U.S. national security.",
           "date": "Dec 8",
           "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/a-far-right-party-will-lead-a-german-state-for-the-1st-time-since-the-nazi-era"
+          "url": "https://www.pbs.org/newshour/show/as-space-weapons-fuel-a-new-arms-race-chinese-test-alarms-u-s"
         },
         {
-          "title": "Far right takes power in German state for first time since World War Two",
-          "summary": "Far right takes power in German state for first time since World War Two. Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.…",
-          "date": "Dec 8",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Zelenskyy urges U.S. to pressure Russia after Trump threatens to cut aid to Ukraine",
-          "summary": "Zelenskyy urges U.S. to pressure Russia after Trump threatens to cut aid to Ukraine. The Ukrainian government relies on U.S.-made weapons and intelligence as it fends off Russia's invasion. (PBS…",
+          "title": "Syria faces multiple crises and slow progress two years after Assad's regime ended",
+          "summary": "Syria faces multiple crises and slow progress two years after Assad's regime ended. Two years after Assad's fall, Syria is facing multiple crises, from sectarian tensions to Israeli incursions…",
           "date": "Dec 8",
           "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/zelenskyy-urges-u-s-to-pressure-russia-after-trump-threatens-to-cut-aid-to-ukraine"
+          "url": "https://www.pbs.org/newshour/world/syria-faces-multiple-crises-and-slow-progress-two-years-after-assads-regime-ended"
         },
         {
-          "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-          "summary": "Estonia questions whether Nato ready to fend off Russian threat by 2030. Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030. (BBC News)",
-          "date": "Dec 8",
+          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+          "summary": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say. Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on…",
+          "date": "Dec 9",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "World on borrowed time with AI safety, Microsoft warns",
-          "summary": "World on borrowed time with AI safety, Microsoft warns. Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting. (BBC News)",
-          "date": "Dec 8",
+          "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+          "summary": "Tracing the victims of one of Russia's deadliest attacks on Ukraine. The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine.",
+          "date": "Dec 9",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
