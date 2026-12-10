@@ -1,44 +1,44 @@
 {
-  "updated": "Dec 10, 2026 at 7:05 AM SGT",
+  "updated": "Dec 11, 2026 at 7:08 AM SGT",
   "sections": [
     {
       "id": "finance",
       "title": "Finance & Markets",
       "items": [
         {
-          "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-          "summary": "The Federal Reserve delivered a quarter-percentage-point rate increase on Wednesday. Key takeaways from the decision and Warsh's press conference highlight the central bank's outlook.",
+          "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+          "summary": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses. A new measure signed into law by President Donald Trump could speed up the federal permitting…",
+          "date": "Dec 10",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
+        },
+        {
+          "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+          "summary": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead. DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed…",
           "date": "Dec 9",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
+          "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html"
         },
         {
-          "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
-          "summary": "The Fed raised rates for the second time in four months. It may take three more hikes to bring stubborn U.S. inflation under control.",
-          "date": "Dec 9",
+          "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+          "summary": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more. Huang’s prepared remarks for House appearance reveal plans for a system that would have addressed…",
+          "date": "Dec 10",
           "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories"
+          "url": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories"
         },
         {
-          "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
-          "summary": "Stocks staged a late comeback and the S&P 500 closed slightly higher even after the Federal Reserve warned of additional rate hikes in coming months.",
-          "date": "Dec 9",
+          "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+          "summary": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so. Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt…",
+          "date": "Dec 10",
           "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories"
+          "url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories"
         },
         {
-          "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
-          "summary": "Broadcom’s stock rises after the chip maker forecast revenue to double, following 245% growth in AI chip revenue last quarter.",
-          "date": "Dec 9",
+          "title": "Has Nvidia reached ‘peak negativity’? Wall Street is divided as 10-Q lays bare the mounting risks.",
+          "summary": "Has Nvidia reached ‘peak negativity’? Wall Street is divided as 10-Q lays bare the mounting risks. Nvidia’s delayed 10-Q included a more expansive discussion of governance and regulatory risks, and…",
+          "date": "Dec 10",
           "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-          "summary": "Jensen Huang’s Nvidia spotlight hides a bigger shift in the U.S.-China tech race. China spent over $5 trillion on industrial policy from 2019-2024, more than five times the U.S.",
-          "date": "Dec 9",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
+          "url": "https://www.marketwatch.com/story/has-nvidia-reached-peak-negativity-wall-street-is-divided-as-10-q-lays-bare-the-mounting-risks-98d73d62?mod=mw_rss_topstories"
         }
       ]
     },
@@ -47,39 +47,39 @@
       "title": "AI & Tech",
       "items": [
         {
-          "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-          "summary": "A landmark 2025 report forecast AI doom by 2030. MIT Technology Review checks whether its predictions are on track. (Dec 9)",
-          "date": "Dec 9",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
-        },
-        {
-          "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-          "summary": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China. First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps. (Dec 9)",
-          "date": "Dec 9",
+          "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+          "summary": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all. Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it. (55 characters)",
+          "date": "Dec 10",
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"
+          "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
         },
         {
-          "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-          "summary": "The creator of Pokémon Go has built an AI model called Vega that turns photos and sensor data into accurate 3D maps of the real world faster than before. (Dec 8)",
-          "date": "Dec 8",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+          "summary": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling. Nvidia CEO says the company will adopt a new compliance policy in response to concerns about chip…",
+          "date": "Dec 10",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
         },
         {
-          "title": "Google will spin up quantum computer at MIT in 2028",
-          "summary": "Google will spin up a quantum computer at MIT in 2028. The company is being paid to build and operate it. (Dec 9)",
-          "date": "Dec 9",
+          "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+          "summary": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says. Panos Panay hints at smart glasses and various form factors. (112 characters)",
+          "date": "Dec 10",
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/"
+          "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
         },
         {
-          "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
-          "summary": "The catastrophic New Glenn failure appears to have transformed Blue Origin. The sleeping giant of the US space industry may have finally awoken. (Dec 9)",
-          "date": "Dec 9",
+          "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+          "summary": "Gemini Notebook upgrade promises 93% fewer hallucinations. Google's model upgrade promises faster and better answers in Gemini Notebook. (118 characters)",
+          "date": "Dec 10",
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/"
+          "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
+        },
+        {
+          "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
+          "summary": "The US needs rare earth minerals. This startup has a cleaner way to get them. Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons. (157…",
+          "date": "Dec 10",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/"
         }
       ]
     },
@@ -88,39 +88,39 @@
       "title": "World News",
       "items": [
         {
-          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-          "summary": "Federal Reserve hikes US interest rate and signals further rises likely in 2027. It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay…",
-          "date": "Dec 9",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "As space weapons fuel a new arms race, Chinese test alarms U.S.",
-          "summary": "As space weapons fuel a new arms race, Chinese test alarms U.S. The Chinese government is believed to be testing a space-based weapon system that could potentially threaten U.S. national security.",
-          "date": "Dec 8",
+          "title": "Eisenkot sworn in as Israel's next prime minister after winning vote in parliament",
+          "summary": "Gadi Eisenkot has been sworn in as Israel's next prime minister after winning a parliamentary confidence vote. His victory ends Benjamin Netanyahu's time in office and disbands the country's most…",
+          "date": "Dec 10",
           "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/show/as-space-weapons-fuel-a-new-arms-race-chinese-test-alarms-u-s"
+          "url": "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"
         },
         {
-          "title": "Syria faces multiple crises and slow progress two years after Assad's regime ended",
-          "summary": "Syria faces multiple crises and slow progress two years after Assad's regime ended. Two years after Assad's fall, Syria is facing multiple crises, from sectarian tensions to Israeli incursions…",
-          "date": "Dec 8",
+          "title": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference",
+          "summary": "In his year-end news conference, President Vladimir Putin boasted about Russia's battlefield nuclear weapons exceeding NATO's and claimed his forces are making progress in Ukraine.",
+          "date": "Dec 10",
           "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/syria-faces-multiple-crises-and-slow-progress-two-years-after-assads-regime-ended"
+          "url": "https://www.pbs.org/newshour/world/putin-boasts-about-russias-position-in-ukraine-and-nuclear-arsenal-in-his-year-end-news-conference"
         },
         {
-          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-          "summary": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say. Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on…",
-          "date": "Dec 9",
+          "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+          "summary": "A Ukrainian strike on the Russian city of Taganrog killed 14 people, authorities said. Nine others remain missing following the attack on Wednesday.",
+          "date": "Dec 10",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
-          "summary": "Tracing the victims of one of Russia's deadliest attacks on Ukraine. The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine.",
+          "title": "Houthis strike central Riyadh with direct hit on Saudi landmark",
+          "summary": "Iran-backed Houthi rebels struck a prominent skyscraper in central Riyadh with a direct hit, injuring more than a dozen people. The attack comes as the Houthis expand their control in Yemen.",
           "date": "Dec 9",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/show/houthi-strikeshouthis-strike-central-riyadh-with-direct-hit-on-saudi-landmark"
+        },
+        {
+          "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+          "summary": "In his annual phone-in, President Putin said the conquest of east Ukraine is 'inevitable' and vowed to continue the war until victory as Russians asked when it would end.",
+          "date": "Dec 10",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
