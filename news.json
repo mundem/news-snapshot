@@ -1,44 +1,44 @@
 {
-  "updated": "Dec 11, 2026 at 7:08 AM SGT",
+  "updated": "Dec 12, 2026 at 6:59 AM SGT",
   "sections": [
     {
       "id": "finance",
       "title": "Finance & Markets",
       "items": [
         {
-          "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-          "summary": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses. A new measure signed into law by President Donald Trump could speed up the federal permitting…",
-          "date": "Dec 10",
+          "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+          "summary": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes. Goolsbee cited services inflation and items tied to the artificial intelligence buildout as worrying…",
+          "date": "Dec 11",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
+          "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
+        },
+        {
+          "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
+          "summary": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans. A cybersecurity incident has left customers locked out of their…",
+          "date": "Dec 11",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories"
         },
         {
           "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-          "summary": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead. DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed…",
+          "summary": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead. Gundlach warned of worsening credit conditions after the Fed raised rates and projected…",
           "date": "Dec 9",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html"
         },
         {
-          "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
-          "summary": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more. Huang’s prepared remarks for House appearance reveal plans for a system that would have addressed…",
-          "date": "Dec 10",
+          "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+          "summary": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear. The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first…",
+          "date": "Dec 11",
           "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories"
+          "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories"
         },
         {
-          "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-          "summary": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so. Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt…",
-          "date": "Dec 10",
+          "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
+          "summary": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year. Budget battles are on deck next year as Democrats take over Congress and prepare to spar with…",
+          "date": "Dec 11",
           "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Has Nvidia reached ‘peak negativity’? Wall Street is divided as 10-Q lays bare the mounting risks.",
-          "summary": "Has Nvidia reached ‘peak negativity’? Wall Street is divided as 10-Q lays bare the mounting risks. Nvidia’s delayed 10-Q included a more expansive discussion of governance and regulatory risks, and…",
-          "date": "Dec 10",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/has-nvidia-reached-peak-negativity-wall-street-is-divided-as-10-q-lays-bare-the-mounting-risks-98d73d62?mod=mw_rss_topstories"
+          "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories"
         }
       ]
     },
@@ -47,39 +47,39 @@
       "title": "AI & Tech",
       "items": [
         {
-          "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-          "summary": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all. Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it. (55 characters)",
-          "date": "Dec 10",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
-        },
-        {
-          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-          "summary": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling. Nvidia CEO says the company will adopt a new compliance policy in response to concerns about chip…",
-          "date": "Dec 10",
+          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "summary": "OpenAI is rolling out GPT-6.3 Astra, its new flagship AI model that can perceive audio and video natively for the first time instead of using separate tools.",
+          "date": "Dec 11",
           "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
         },
         {
-          "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-          "summary": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says. Panos Panay hints at smart glasses and various form factors. (112 characters)",
-          "date": "Dec 10",
+          "title": "Discord is ditching Electron for a new Rust-based client",
+          "summary": "Discord is replacing its Electron-based app with a new Rust-based client called Discord Phoenix, promising faster load times and a smaller memory footprint.",
+          "date": "Dec 11",
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
+          "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/"
         },
         {
-          "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-          "summary": "Gemini Notebook upgrade promises 93% fewer hallucinations. Google's model upgrade promises faster and better answers in Gemini Notebook. (118 characters)",
-          "date": "Dec 10",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
+          "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+          "summary": "Artificial intelligence is rapidly infiltrating IVF and other areas of medicine, but it remains unclear whether the AI tools are actually helping patients.",
+          "date": "Dec 11",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
         },
         {
-          "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
-          "summary": "The US needs rare earth minerals. This startup has a cleaner way to get them. Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons. (157…",
-          "date": "Dec 10",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/"
+          "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+          "summary": "A landmark 2025 report forecast detailed AI developments and potential doom by 2030. MIT Technology Review examines whether its predictions are on track.",
+          "date": "Dec 9",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+        },
+        {
+          "title": "Four not-quite-breakthroughs that will shape 2027",
+          "summary": "MIT Technology Review highlights four not-quite-breakthrough technologies that are expected to shape progress in 2027.",
+          "date": "Dec 11",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/"
         }
       ]
     },
@@ -88,39 +88,39 @@
       "title": "World News",
       "items": [
         {
-          "title": "Eisenkot sworn in as Israel's next prime minister after winning vote in parliament",
-          "summary": "Gadi Eisenkot has been sworn in as Israel's next prime minister after winning a parliamentary confidence vote. His victory ends Benjamin Netanyahu's time in office and disbands the country's most…",
-          "date": "Dec 10",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"
-        },
-        {
-          "title": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference",
-          "summary": "In his year-end news conference, President Vladimir Putin boasted about Russia's battlefield nuclear weapons exceeding NATO's and claimed his forces are making progress in Ukraine.",
-          "date": "Dec 10",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/putin-boasts-about-russias-position-in-ukraine-and-nuclear-arsenal-in-his-year-end-news-conference"
-        },
-        {
-          "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-          "summary": "A Ukrainian strike on the Russian city of Taganrog killed 14 people, authorities said. Nine others remain missing following the attack on Wednesday.",
-          "date": "Dec 10",
+          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "summary": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires. Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+          "date": "Dec 11",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Houthis strike central Riyadh with direct hit on Saudi landmark",
-          "summary": "Iran-backed Houthi rebels struck a prominent skyscraper in central Riyadh with a direct hit, injuring more than a dozen people. The attack comes as the Houthis expand their control in Yemen.",
-          "date": "Dec 9",
+          "title": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
+          "summary": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange. President Donald Trump said Russian President Vladimir Putin agreed Friday to a pair of holiday…",
+          "date": "Dec 11",
           "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/show/houthi-strikeshouthis-strike-central-riyadh-with-direct-hit-on-saudi-landmark"
+          "url": "https://www.pbs.org/newshour/world/putin-says-trump-informed-him-of-the-decision-to-free-russian-journalist-arrested-in-the-u-s-earlier-this-month"
         },
         {
-          "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-          "summary": "In his annual phone-in, President Putin said the conquest of east Ukraine is 'inevitable' and vowed to continue the war until victory as Russians asked when it would end.",
+          "title": "Trump invites Israel's Eisenkot to the White House as both sides seek to mend ties",
+          "summary": "Trump invites Israel's Eisenkot to the White House as both sides seek to mend ties. President Donald Trump has invited new Israeli Prime Minister Gadi Eisenkot to meet him at the White House, as both…",
+          "date": "Dec 11",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/eisenkot-vows-to-change-the-course-of-israel-as-world-leaders-congratulate-the-new-prime-minister"
+        },
+        {
+          "title": "Eisenkot takes power in Israel, ending Netanyahu's long rule as prime minister",
+          "summary": "Eisenkot takes power in Israel, ending Netanyahu's long rule as prime minister. After three decades of Benjamin Netanyahu dominating the country's political landscape, Israel has a new prime…",
           "date": "Dec 10",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/show/eisenkot-takes-power-in-israel-ending-netanyahus-long-rule-as-prime-minister"
+        },
+        {
+          "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+          "summary": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine. At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car…",
+          "date": "Dec 11",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
