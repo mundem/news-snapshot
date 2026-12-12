@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 12, 2026 at 6:59 AM SGT",
+  "updated": "Dec 13, 2026 at 6:56 AM SGT",
   "sections": [
     {
       "id": "finance",
@@ -13,32 +13,32 @@
           "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
         },
         {
-          "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
-          "summary": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans. A cybersecurity incident has left customers locked out of their…",
-          "date": "Dec 11",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories"
-        },
-        {
           "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-          "summary": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead. Gundlach warned of worsening credit conditions after the Fed raised rates and projected…",
+          "summary": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead. DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed…",
           "date": "Dec 9",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html"
         },
         {
-          "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-          "summary": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear. The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first…",
-          "date": "Dec 11",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories"
+          "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+          "summary": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb. Janus Henderson Investors' Michael Contopoulos warns a dilemma may be…",
+          "date": "Dec 12",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html"
         },
         {
-          "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
-          "summary": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year. Budget battles are on deck next year as Democrats take over Congress and prepare to spar with…",
-          "date": "Dec 11",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories"
+          "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+          "summary": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility. High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the…",
+          "date": "Dec 12",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html"
+        },
+        {
+          "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+          "summary": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses. A new measure signed into law by President Donald Trump could speed up the federal permitting timeline.",
+          "date": "Dec 10",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
         }
       ]
     },
@@ -47,39 +47,39 @@
       "title": "AI & Tech",
       "items": [
         {
-          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-          "summary": "OpenAI is rolling out GPT-6.3 Astra, its new flagship AI model that can perceive audio and video natively for the first time instead of using separate tools.",
-          "date": "Dec 11",
+          "title": "Researchers derailed AI cyberattacks with video games",
+          "summary": "Researchers derailed AI cyberattacks with video games. Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks.",
+          "date": "Dec 12",
           "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
         },
         {
-          "title": "Discord is ditching Electron for a new Rust-based client",
-          "summary": "Discord is replacing its Electron-based app with a new Rust-based client called Discord Phoenix, promising faster load times and a smaller memory footprint.",
+          "title": "OpenAI’s new water and power numbers are missing the big picture",
+          "summary": "OpenAI’s new water and power numbers are missing the big picture. OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in…",
+          "date": "Dec 12",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+        },
+        {
+          "title": "Four not-quite-breakthroughs that will shape 2027",
+          "summary": "Four not-quite-breakthroughs that will shape 2027. MIT Technology Review’s newsroom highlights advances expected to influence the coming year as part of its annual Breakthrough Technologies project.",
           "date": "Dec 11",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/"
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/"
         },
         {
           "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-          "summary": "Artificial intelligence is rapidly infiltrating IVF and other areas of medicine, but it remains unclear whether the AI tools are actually helping patients.",
+          "summary": "AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence tools are rapidly entering fertility medicine, but their effectiveness remains unclear.",
           "date": "Dec 11",
           "source": "MIT Technology Review",
           "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
         },
         {
-          "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-          "summary": "A landmark 2025 report forecast detailed AI developments and potential doom by 2030. MIT Technology Review examines whether its predictions are on track.",
-          "date": "Dec 9",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
-        },
-        {
-          "title": "Four not-quite-breakthroughs that will shape 2027",
-          "summary": "MIT Technology Review highlights four not-quite-breakthrough technologies that are expected to shape progress in 2027.",
-          "date": "Dec 11",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/"
+          "title": "Why the SpaceX-Tesla merger fell apart",
+          "summary": "Why the SpaceX-Tesla merger fell apart. Former Verge reporter Sean O’Kane discusses one of the biggest surprises in Elon Musk’s companies with The Verge.",
+          "date": "Dec 12",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart"
         }
       ]
     },
@@ -88,39 +88,39 @@
       "title": "World News",
       "items": [
         {
-          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-          "summary": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires. Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-          "date": "Dec 11",
+          "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+          "summary": "Blast at Serbia explosives factory kills 11 and injures more than 1,700. The country's Seismological Survey recorded more than 10 detonations within a 15-minute time span.",
+          "date": "Dec 12",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Canada and India conclude trade talks to cut or eliminate tariffs on over 95% of trade, Carney says",
+          "summary": "Canada and India conclude trade talks to cut or eliminate tariffs on over 95% of trade, Carney says. Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi head next to President…",
+          "date": "Dec 12",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/canada-and-india-conclude-trade-talks-to-cut-or-eliminate-tariffs-on-over-95-of-trade-carney-says"
+        },
+        {
+          "title": "Senate passes funding bill to avert US government shutdown",
+          "summary": "Senate passes funding bill to avert US government shutdown. President Trump confirms the government would remain funded and that \"there'll be no shutdown\".",
+          "date": "Dec 12",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
-          "summary": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange. President Donald Trump said Russian President Vladimir Putin agreed Friday to a pair of holiday…",
+          "summary": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange. President Donald Trump said Russian President Vladimir Putin agreed to a pair of holiday ceasefires and…",
           "date": "Dec 11",
           "source": "PBS NewsHour",
           "url": "https://www.pbs.org/newshour/world/putin-says-trump-informed-him-of-the-decision-to-free-russian-journalist-arrested-in-the-u-s-earlier-this-month"
         },
         {
-          "title": "Trump invites Israel's Eisenkot to the White House as both sides seek to mend ties",
-          "summary": "Trump invites Israel's Eisenkot to the White House as both sides seek to mend ties. President Donald Trump has invited new Israeli Prime Minister Gadi Eisenkot to meet him at the White House, as both…",
-          "date": "Dec 11",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/eisenkot-vows-to-change-the-course-of-israel-as-world-leaders-congratulate-the-new-prime-minister"
-        },
-        {
-          "title": "Eisenkot takes power in Israel, ending Netanyahu's long rule as prime minister",
-          "summary": "Eisenkot takes power in Israel, ending Netanyahu's long rule as prime minister. After three decades of Benjamin Netanyahu dominating the country's political landscape, Israel has a new prime…",
-          "date": "Dec 10",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/show/eisenkot-takes-power-in-israel-ending-netanyahus-long-rule-as-prime-minister"
-        },
-        {
-          "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-          "summary": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine. At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car…",
-          "date": "Dec 11",
+          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "summary": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires. Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+          "date": "Dec 12",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
