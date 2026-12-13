@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 13, 2026 at 6:56 AM SGT",
+  "updated": "Dec 14, 2026 at 6:58 AM SGT",
   "sections": [
     {
       "id": "finance",
@@ -13,6 +13,13 @@
           "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
         },
         {
+          "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+          "summary": "What made the Fed change its tune on inflation — and start talking tough about raising rates. Federal Reserve officials are suddenly talking and acting aggressively after more than a year of…",
+          "date": "Dec 13",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories"
+        },
+        {
           "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
           "summary": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead. DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed…",
           "date": "Dec 9",
@@ -20,25 +27,18 @@
           "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html"
         },
         {
-          "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-          "summary": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb. Janus Henderson Investors' Michael Contopoulos warns a dilemma may be…",
-          "date": "Dec 12",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html"
+          "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+          "summary": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening. Financial markets are flashing several warning signs about the U.S. economy’s resilience.",
+          "date": "Dec 13",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories"
         },
         {
-          "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-          "summary": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility. High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the…",
-          "date": "Dec 12",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html"
-        },
-        {
-          "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-          "summary": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses. A new measure signed into law by President Donald Trump could speed up the federal permitting timeline.",
-          "date": "Dec 10",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
+          "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+          "summary": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week. Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.",
+          "date": "Dec 13",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories"
         }
       ]
     },
@@ -47,11 +47,11 @@
       "title": "AI & Tech",
       "items": [
         {
-          "title": "Researchers derailed AI cyberattacks with video games",
+          "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
           "summary": "Researchers derailed AI cyberattacks with video games. Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks.",
-          "date": "Dec 12",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+          "date": "Dec 9",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
         },
         {
           "title": "OpenAI’s new water and power numbers are missing the big picture",
@@ -61,25 +61,25 @@
           "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
         },
         {
-          "title": "Four not-quite-breakthroughs that will shape 2027",
-          "summary": "Four not-quite-breakthroughs that will shape 2027. MIT Technology Review’s newsroom highlights advances expected to influence the coming year as part of its annual Breakthrough Technologies project.",
-          "date": "Dec 11",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/"
-        },
-        {
           "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-          "summary": "AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence tools are rapidly entering fertility medicine, but their effectiveness remains unclear.",
+          "summary": "AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine and might even be able to help people conceive.",
           "date": "Dec 11",
           "source": "MIT Technology Review",
           "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
         },
         {
-          "title": "Why the SpaceX-Tesla merger fell apart",
-          "summary": "Why the SpaceX-Tesla merger fell apart. Former Verge reporter Sean O’Kane discusses one of the biggest surprises in Elon Musk’s companies with The Verge.",
+          "title": "For sale: Custom space program, ready to launch",
+          "summary": "For sale: Custom space program, ready to launch. Countries no longer need a national space program. What does that mean for geopolitics?",
           "date": "Dec 12",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart"
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/"
+        },
+        {
+          "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+          "summary": "Voyager 1 stopped communicating, so NASA tried turning it off and on again. Voyager 1 is now more than one light-day from Earth.",
+          "date": "Dec 11",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
         }
       ]
     },
@@ -88,39 +88,39 @@
       "title": "World News",
       "items": [
         {
-          "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-          "summary": "Blast at Serbia explosives factory kills 11 and injures more than 1,700. The country's Seismological Survey recorded more than 10 detonations within a 15-minute time span.",
-          "date": "Dec 12",
+          "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+          "summary": "Serbia explosion death toll rises to 14 as thousands still displaced. The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against…",
+          "date": "Dec 13",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Canada and India conclude trade talks to cut or eliminate tariffs on over 95% of trade, Carney says",
-          "summary": "Canada and India conclude trade talks to cut or eliminate tariffs on over 95% of trade, Carney says. Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi head next to President…",
+          "title": "AP sources: Trump will host new Israeli PM Eisenkot for upcoming talks in Florida",
+          "summary": "AP sources: Trump will host new Israeli PM Eisenkot for upcoming talks in Florida. Trump will take a break from his Christmas holiday to host Eisenkot during the week of Dec. 21 at his Mar-a-Lago…",
+          "date": "Dec 13",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/ap-sources-trump-will-host-new-israeli-pm-eisenkot-for-upcoming-talks-in-florida"
+        },
+        {
+          "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+          "summary": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile. Puigdemont, the 63-year-old former president of the northeastern Spanish region, had been a fugitive from Spanish…",
+          "date": "Dec 13",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/catalan-separatist-puigdemont-returns-to-spain-after-9-years-in-self-imposed-exile"
+        },
+        {
+          "title": "Canada and India reach free trade deal as Modi echoes Carney's Davos message",
+          "summary": "Canada and India reach free trade deal as Modi echoes Carney's Davos message. Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi head next to President Donald Trump's Group…",
           "date": "Dec 12",
           "source": "PBS NewsHour",
           "url": "https://www.pbs.org/newshour/world/canada-and-india-conclude-trade-talks-to-cut-or-eliminate-tariffs-on-over-95-of-trade-carney-says"
         },
         {
-          "title": "Senate passes funding bill to avert US government shutdown",
-          "summary": "Senate passes funding bill to avert US government shutdown. President Trump confirms the government would remain funded and that \"there'll be no shutdown\".",
+          "title": "Baby in Gaza is delivered alive but in critical condition after Israeli strike kills his mother",
+          "summary": "Baby in Gaza is delivered alive but in critical condition after Israeli strike kills his mother. The strike killed the baby's parents, Tawfiq Abu Mousa, 38, and his wife, Rawia Abu Mousa, 35, when…",
           "date": "Dec 12",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
-          "summary": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange. President Donald Trump said Russian President Vladimir Putin agreed to a pair of holiday ceasefires and…",
-          "date": "Dec 11",
           "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/putin-says-trump-informed-him-of-the-decision-to-free-russian-journalist-arrested-in-the-u-s-earlier-this-month"
-        },
-        {
-          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-          "summary": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires. Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-          "date": "Dec 12",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.pbs.org/newshour/world/baby-in-gaza-is-delivered-alive-but-in-critical-condition-after-israeli-strike-kills-his-mother"
         }
       ]
     }
