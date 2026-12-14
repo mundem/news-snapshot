@@ -1,44 +1,44 @@
 {
-  "updated": "Dec 14, 2026 at 6:58 AM SGT",
+  "updated": "Dec 15, 2026 at 7:13 AM SGT",
   "sections": [
     {
       "id": "finance",
       "title": "Finance & Markets",
       "items": [
         {
-          "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-          "summary": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes. Goolsbee cited services inflation and items tied to the artificial intelligence buildout as worrying…",
-          "date": "Dec 11",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
-        },
-        {
-          "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-          "summary": "What made the Fed change its tune on inflation — and start talking tough about raising rates. Federal Reserve officials are suddenly talking and acting aggressively after more than a year of…",
-          "date": "Dec 13",
+          "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+          "summary": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead. The latest bout of weakness pushed major indexes like the S&P 500 and Nasdaq Composite…",
+          "date": "Dec 14",
           "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories"
+          "url": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories"
         },
         {
-          "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-          "summary": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead. DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed…",
-          "date": "Dec 9",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html"
-        },
-        {
-          "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
-          "summary": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening. Financial markets are flashing several warning signs about the U.S. economy’s resilience.",
-          "date": "Dec 13",
+          "title": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+          "summary": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia. A bipartisan group of four senators calls for an end to certain export licenses that let Nvidia sell AI chips…",
+          "date": "Dec 14",
           "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories"
+          "url": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories"
         },
         {
-          "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
-          "summary": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week. Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.",
-          "date": "Dec 13",
+          "title": "Oracle’s shares jump after earnings beat and new cloud deals",
+          "summary": "Oracle’s shares jump after earnings beat and new cloud deals. New cloud contracts with Google and Meta are giving investors confidence in Oracle’s AI push. (Dec 14)",
+          "date": "Dec 14",
           "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories"
+          "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories"
+        },
+        {
+          "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
+          "summary": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says. An analyst cut his estimates for the chip maker’s future revenue as its neocloud partners face challenges with…",
+          "date": "Dec 14",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories"
+        },
+        {
+          "title": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
+          "summary": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp. Fresh production delays are in store for Boeing, impacting a new model of one of its most storied airplanes. (Dec 14)",
+          "date": "Dec 14",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories"
         }
       ]
     },
@@ -47,39 +47,39 @@
       "title": "AI & Tech",
       "items": [
         {
-          "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-          "summary": "Researchers derailed AI cyberattacks with video games. Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks.",
-          "date": "Dec 9",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
-        },
-        {
-          "title": "OpenAI’s new water and power numbers are missing the big picture",
-          "summary": "OpenAI’s new water and power numbers are missing the big picture. OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in…",
-          "date": "Dec 12",
+          "title": "Kodiak launches daily driverless freight runs in Texas",
+          "summary": "Kodiak AI has pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. (Dec 14)",
+          "date": "Dec 14",
           "source": "The Verge",
-          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+          "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
         },
         {
-          "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-          "summary": "AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine and might even be able to help people conceive.",
-          "date": "Dec 11",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
+          "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+          "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" (Dec 14)",
+          "date": "Dec 14",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
         },
         {
-          "title": "For sale: Custom space program, ready to launch",
-          "summary": "For sale: Custom space program, ready to launch. Countries no longer need a national space program. What does that mean for geopolitics?",
-          "date": "Dec 12",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/"
+          "title": "Apple’s iOS 27.3 update expands Siri AI",
+          "summary": "Apple has released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to Safari, Health, and Apple TV apps. (Dec 14)",
+          "date": "Dec 14",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
         },
         {
-          "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
-          "summary": "Voyager 1 stopped communicating, so NASA tried turning it off and on again. Voyager 1 is now more than one light-day from Earth.",
-          "date": "Dec 11",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
+          "title": "Apple is delaying Siri Recap and Live Rewind",
+          "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would have turned the Apple Watch Series 12 and Ultra 4 into always-listening devices. (Dec 14)",
+          "date": "Dec 14",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+        },
+        {
+          "title": "Gemini AI is getting a Muse-like agentic makeover",
+          "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. (Dec 14)",
+          "date": "Dec 14",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
         }
       ]
     },
@@ -88,39 +88,39 @@
       "title": "World News",
       "items": [
         {
-          "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-          "summary": "Serbia explosion death toll rises to 14 as thousands still displaced. The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against…",
-          "date": "Dec 13",
+          "title": "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures",
+          "summary": "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures. Rescuers searched for 41 people who are believed to be under debris as snow blanketed the area.",
+          "date": "Dec 14",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/strong-earthquake-in-northwest-china-kills-at-least-62-as-rescuers-search-in-freezing-temperatures"
+        },
+        {
+          "title": "Putin tells the G20 that Russia is open to peace with Ukraine. But European leaders hit back hard",
+          "summary": "Putin tells the G20 that Russia is open to peace with Ukraine. But European leaders hit back hard. Russian President Vladimir Putin told the world's top economies that Moscow is open to a peaceful…",
+          "date": "Dec 14",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/putin-tells-the-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard"
+        },
+        {
+          "title": "Israel's new government approves official inquiry into security failures around the Oct. 7 attacks",
+          "summary": "Israel's new government approves official inquiry into security failures around the Oct. 7 attacks. New Prime Minister Gadi Eisenkot campaigned on a vow to hold officials accountable for the attack…",
+          "date": "Dec 14",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/israels-new-government-approves-official-inquiry-into-security-failures-around-the-oct-7-attacks"
+        },
+        {
+          "title": "Russia announces 3 holiday ceasefires in Ukraine, urges Kyiv to reciprocate",
+          "summary": "Russia announces 3 holiday ceasefires in Ukraine, urges Kyiv to reciprocate. Russia's military will pause hostilities with Ukraine during three 48-hour ceasefires covering the Christmas and New…",
+          "date": "Dec 14",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/russia-announces-3-holiday-ceasefires-in-ukraine-urges-kyiv-to-reciprocate"
+        },
+        {
+          "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+          "summary": "Nigeria is world's second-deadliest conflict nation after Ukraine - report. Violence has also raised concerns ahead of the January 2027 presidential election.",
+          "date": "Dec 14",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "AP sources: Trump will host new Israeli PM Eisenkot for upcoming talks in Florida",
-          "summary": "AP sources: Trump will host new Israeli PM Eisenkot for upcoming talks in Florida. Trump will take a break from his Christmas holiday to host Eisenkot during the week of Dec. 21 at his Mar-a-Lago…",
-          "date": "Dec 13",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/ap-sources-trump-will-host-new-israeli-pm-eisenkot-for-upcoming-talks-in-florida"
-        },
-        {
-          "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-          "summary": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile. Puigdemont, the 63-year-old former president of the northeastern Spanish region, had been a fugitive from Spanish…",
-          "date": "Dec 13",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/catalan-separatist-puigdemont-returns-to-spain-after-9-years-in-self-imposed-exile"
-        },
-        {
-          "title": "Canada and India reach free trade deal as Modi echoes Carney's Davos message",
-          "summary": "Canada and India reach free trade deal as Modi echoes Carney's Davos message. Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi head next to President Donald Trump's Group…",
-          "date": "Dec 12",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/canada-and-india-conclude-trade-talks-to-cut-or-eliminate-tariffs-on-over-95-of-trade-carney-says"
-        },
-        {
-          "title": "Baby in Gaza is delivered alive but in critical condition after Israeli strike kills his mother",
-          "summary": "Baby in Gaza is delivered alive but in critical condition after Israeli strike kills his mother. The strike killed the baby's parents, Tawfiq Abu Mousa, 38, and his wife, Rawia Abu Mousa, 35, when…",
-          "date": "Dec 12",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/baby-in-gaza-is-delivered-alive-but-in-critical-condition-after-israeli-strike-kills-his-mother"
+          "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
