@@ -1,44 +1,44 @@
 {
-  "updated": "Dec 15, 2026 at 7:13 AM SGT",
+  "updated": "Dec 16, 2026 at 7:07 AM SGT",
   "sections": [
     {
       "id": "finance",
       "title": "Finance & Markets",
       "items": [
         {
-          "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
-          "summary": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead. The latest bout of weakness pushed major indexes like the S&P 500 and Nasdaq Composite…",
-          "date": "Dec 14",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories"
+          "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+          "summary": "China's economy shows continued weakness in November as key economic indicators disappoint. Investment slump continued with indicators faring worse than expected in the world's second largest…",
+          "date": "Dec 15",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
         },
         {
-          "title": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
-          "summary": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia. A bipartisan group of four senators calls for an end to certain export licenses that let Nvidia sell AI chips…",
-          "date": "Dec 14",
+          "title": "Dow and Nasdaq turn negative for 2026 as sellers seize control of the stock market",
+          "summary": "Dow and Nasdaq turn negative for 2026 as sellers seize control of the stock market. \"The bottom line is we are in a downtrend,\" says Interactive Brokers’ Steve Sosnick. (MarketWatch)",
+          "date": "Dec 15",
           "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories"
+          "url": "https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories"
         },
         {
-          "title": "Oracle’s shares jump after earnings beat and new cloud deals",
-          "summary": "Oracle’s shares jump after earnings beat and new cloud deals. New cloud contracts with Google and Meta are giving investors confidence in Oracle’s AI push. (Dec 14)",
-          "date": "Dec 14",
+          "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+          "summary": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’. Analysts recommend patience as the stock gets swept up in risks versus fundamentals.…",
+          "date": "Dec 15",
           "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories"
+          "url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories"
         },
         {
-          "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
-          "summary": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says. An analyst cut his estimates for the chip maker’s future revenue as its neocloud partners face challenges with…",
-          "date": "Dec 14",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories"
+          "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+          "summary": "New York Fed President Williams points to more rate hikes, cites AI's impact. Williams expressed confidence that inflation will continue to drift lower but sees the central bank needing to continue…",
+          "date": "Dec 15",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
         },
         {
-          "title": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
-          "summary": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp. Fresh production delays are in store for Boeing, impacting a new model of one of its most storied airplanes. (Dec 14)",
+          "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+          "summary": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation. Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation. (CNBC)",
           "date": "Dec 14",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories"
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
         }
       ]
     },
@@ -47,39 +47,39 @@
       "title": "AI & Tech",
       "items": [
         {
-          "title": "Kodiak launches daily driverless freight runs in Texas",
-          "summary": "Kodiak AI has pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. (Dec 14)",
-          "date": "Dec 14",
+          "title": "The New York Times reaches AI licensing deal with Google",
+          "summary": "The New York Times has struck a multiyear AI content licensing deal with Google. Google can train its AI models on the NYT's articles under the agreement.",
+          "date": "Dec 15",
           "source": "The Verge",
-          "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+          "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
         },
         {
-          "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-          "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" (Dec 14)",
-          "date": "Dec 14",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+          "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+          "summary": "Wikipedia’s AI woes: Hardware demand has tripled costs for the Wikimedia Foundation, which must now pay more to operate 2,500 of its own servers while scraping strains them.",
+          "date": "Dec 15",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
         },
         {
-          "title": "Apple’s iOS 27.3 update expands Siri AI",
-          "summary": "Apple has released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to Safari, Health, and Apple TV apps. (Dec 14)",
-          "date": "Dec 14",
+          "title": "AI is getting smarter — and better at hiding what it’s up to",
+          "summary": "AI is getting smarter and better at hiding what it’s up to. A new METR report found recent advancements make agents not only smarter but also better at concealing their actions.",
+          "date": "Dec 15",
           "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
         },
         {
-          "title": "Apple is delaying Siri Recap and Live Rewind",
-          "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would have turned the Apple Watch Series 12 and Ultra 4 into always-listening devices. (Dec 14)",
-          "date": "Dec 14",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+          "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+          "summary": "Google announces Lyria 4 music AI with more creative control. The DeepMind team believes Lyria 4 can be an element of creative expression.",
+          "date": "Dec 15",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
         },
         {
-          "title": "Gemini AI is getting a Muse-like agentic makeover",
-          "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. (Dec 14)",
-          "date": "Dec 14",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
+          "title": "The satellite launch market is broken—how might we fix it?",
+          "summary": "The satellite launch market is broken. Despite a glut of satellites, no one is ready to step in for SpaceX.",
+          "date": "Dec 15",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/"
         }
       ]
     },
@@ -88,39 +88,39 @@
       "title": "World News",
       "items": [
         {
-          "title": "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures",
-          "summary": "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures. Rescuers searched for 41 people who are believed to be under debris as snow blanketed the area.",
-          "date": "Dec 14",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/strong-earthquake-in-northwest-china-kills-at-least-62-as-rescuers-search-in-freezing-temperatures"
-        },
-        {
-          "title": "Putin tells the G20 that Russia is open to peace with Ukraine. But European leaders hit back hard",
-          "summary": "Putin tells the G20 that Russia is open to peace with Ukraine. But European leaders hit back hard. Russian President Vladimir Putin told the world's top economies that Moscow is open to a peaceful…",
-          "date": "Dec 14",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/politics/putin-tells-the-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard"
-        },
-        {
-          "title": "Israel's new government approves official inquiry into security failures around the Oct. 7 attacks",
-          "summary": "Israel's new government approves official inquiry into security failures around the Oct. 7 attacks. New Prime Minister Gadi Eisenkot campaigned on a vow to hold officials accountable for the attack…",
-          "date": "Dec 14",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/israels-new-government-approves-official-inquiry-into-security-failures-around-the-oct-7-attacks"
-        },
-        {
-          "title": "Russia announces 3 holiday ceasefires in Ukraine, urges Kyiv to reciprocate",
-          "summary": "Russia announces 3 holiday ceasefires in Ukraine, urges Kyiv to reciprocate. Russia's military will pause hostilities with Ukraine during three 48-hour ceasefires covering the Christmas and New…",
-          "date": "Dec 14",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/russia-announces-3-holiday-ceasefires-in-ukraine-urges-kyiv-to-reciprocate"
-        },
-        {
-          "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-          "summary": "Nigeria is world's second-deadliest conflict nation after Ukraine - report. Violence has also raised concerns ahead of the January 2027 presidential election.",
-          "date": "Dec 14",
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "summary": "Russia and Ukraine begin largest prisoner exchange of the war. The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+          "date": "Dec 15",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Thousands displaced by China earthquake now face freezing temperatures in tents",
+          "summary": "Thousands displaced by China earthquake now face freezing temperatures in tents. The cold has complicated relief efforts, but authorities say the search and rescue operation was largely completed by…",
+          "date": "Dec 15",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/thousands-displaced-by-china-earthquake-now-face-freezing-temperatures-in-tents"
+        },
+        {
+          "title": "UN decries Haiti raids that killed nearly 300 people",
+          "summary": "UN decries Haiti raids that killed nearly 300 people. The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
+          "date": "Dec 15",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Venezuela pardons more than 1,000 people detained over political protests",
+          "summary": "Venezuela pardons more than 1,000 people detained over political protests. More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
+          "date": "Dec 15",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Massive search operation after mine explosion in West Bengal",
+          "summary": "Massive search operation after mine explosion in West Bengal. More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
+          "date": "Dec 15",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
