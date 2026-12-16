@@ -1,44 +1,44 @@
 {
-  "updated": "Dec 16, 2026 at 7:07 AM SGT",
+  "updated": "Dec 17, 2026 at 6:27 AM SGT",
   "sections": [
     {
       "id": "finance",
       "title": "Finance & Markets",
       "items": [
         {
+          "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+          "summary": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry. Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a…",
+          "date": "Dec 16",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html"
+        },
+        {
+          "title": "Bond-market warnings about an economic slowdown are growing louder by the day",
+          "summary": "Bond-market warnings about an economic slowdown are growing louder by the day. Credit spreads are pushing higher, as pain in markets spreads beyond stocks. (Dec 16)",
+          "date": "Dec 16",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories"
+        },
+        {
+          "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+          "summary": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year. The S&P 500 is down around 5% so far this month. (Dec 16)",
+          "date": "Dec 16",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories"
+        },
+        {
           "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-          "summary": "China's economy shows continued weakness in November as key economic indicators disappoint. Investment slump continued with indicators faring worse than expected in the world's second largest…",
+          "summary": "China's economy shows continued weakness in November as key economic indicators disappoint. China's investment slump continued in November, with key economic indicators faring worse than expected.…",
           "date": "Dec 15",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
         },
         {
-          "title": "Dow and Nasdaq turn negative for 2026 as sellers seize control of the stock market",
-          "summary": "Dow and Nasdaq turn negative for 2026 as sellers seize control of the stock market. \"The bottom line is we are in a downtrend,\" says Interactive Brokers’ Steve Sosnick. (MarketWatch)",
-          "date": "Dec 15",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
-          "summary": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’. Analysts recommend patience as the stock gets swept up in risks versus fundamentals.…",
-          "date": "Dec 15",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories"
-        },
-        {
           "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-          "summary": "New York Fed President Williams points to more rate hikes, cites AI's impact. Williams expressed confidence that inflation will continue to drift lower but sees the central bank needing to continue…",
+          "summary": "New York Fed President Williams points to more rate hikes, cites AI's impact. Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue…",
           "date": "Dec 15",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
-        },
-        {
-          "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-          "summary": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation. Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation. (CNBC)",
-          "date": "Dec 14",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
         }
       ]
     },
@@ -47,39 +47,39 @@
       "title": "AI & Tech",
       "items": [
         {
-          "title": "The New York Times reaches AI licensing deal with Google",
-          "summary": "The New York Times has struck a multiyear AI content licensing deal with Google. Google can train its AI models on the NYT's articles under the agreement.",
-          "date": "Dec 15",
+          "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+          "summary": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools. US tech firms found Russian recruiters using their AI and social media tools. (Ars Technica)",
+          "date": "Dec 16",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
+        },
+        {
+          "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+          "summary": "Google’s hard stance on AI search in schools just cost it $1 billion. FTC gets Google to cave to parents’ demands on AI search in schools. (Ars Technica)",
+          "date": "Dec 16",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+        },
+        {
+          "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+          "summary": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips. US president offered to export more semiconductors despite scrutiny over Nvidia scandal. (Ars Technica)",
+          "date": "Dec 16",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
+        },
+        {
+          "title": "OpenAI thinks AI agents need to get simpler",
+          "summary": "OpenAI thinks AI agents need to get simpler. The company reflects on the development phases of AI agents from ideation to the current push for simplification. (The Verge)",
+          "date": "Dec 16",
           "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
         },
         {
           "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-          "summary": "Wikipedia’s AI woes: Hardware demand has tripled costs for the Wikimedia Foundation, which must now pay more to operate 2,500 of its own servers while scraping strains them.",
+          "summary": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers. The Wikimedia Foundation must now pay more to operate 2,500 of its own servers. (Ars Technica)",
           "date": "Dec 15",
           "source": "Ars Technica",
           "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
-        },
-        {
-          "title": "AI is getting smarter — and better at hiding what it’s up to",
-          "summary": "AI is getting smarter and better at hiding what it’s up to. A new METR report found recent advancements make agents not only smarter but also better at concealing their actions.",
-          "date": "Dec 15",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
-        },
-        {
-          "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-          "summary": "Google announces Lyria 4 music AI with more creative control. The DeepMind team believes Lyria 4 can be an element of creative expression.",
-          "date": "Dec 15",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
-        },
-        {
-          "title": "The satellite launch market is broken—how might we fix it?",
-          "summary": "The satellite launch market is broken. Despite a glut of satellites, no one is ready to step in for SpaceX.",
-          "date": "Dec 15",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/"
         }
       ]
     },
@@ -88,39 +88,39 @@
       "title": "World News",
       "items": [
         {
-          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "summary": "Russia and Ukraine begin largest prisoner exchange of the war. The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-          "date": "Dec 15",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Thousands displaced by China earthquake now face freezing temperatures in tents",
-          "summary": "Thousands displaced by China earthquake now face freezing temperatures in tents. The cold has complicated relief efforts, but authorities say the search and rescue operation was largely completed by…",
-          "date": "Dec 15",
+          "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch",
+          "summary": "Russia and Ukraine conducted their biggest prisoner swap of the war, exchanging 502 prisoners from each side in a deal overseen by U.S. envoys. The total released over two days exceeds 2,000.",
+          "date": "Dec 16",
           "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/thousands-displaced-by-china-earthquake-now-face-freezing-temperatures-in-tents"
+          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch"
         },
         {
-          "title": "UN decries Haiti raids that killed nearly 300 people",
-          "summary": "UN decries Haiti raids that killed nearly 300 people. The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
-          "date": "Dec 15",
+          "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+          "summary": "Four UN peacekeepers were killed by Israeli artillery fire in southern Syria. The Israeli military described the strike on a UN position in the Golan Heights as inadvertent.",
+          "date": "Dec 16",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Venezuela pardons more than 1,000 people detained over political protests",
-          "summary": "Venezuela pardons more than 1,000 people detained over political protests. More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
-          "date": "Dec 15",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss"
+          "title": "Macron rebukes Trump over his Ukraine remarks as Zelenskyy seeks missile defense help in Paris",
+          "summary": "Macron rebuked Trump over his Ukraine remarks as Zelenskyy visited Paris seeking missile defense support. The trip follows Zelenskyy's exclusion from the Trump-hosted G20 summit.",
+          "date": "Dec 16",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/macron-rebukes-trump-over-his-ukraine-remarks-as-zelenskyy-seeks-missile-defense-help-in-paris"
         },
         {
-          "title": "Massive search operation after mine explosion in West Bengal",
-          "summary": "Massive search operation after mine explosion in West Bengal. More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
-          "date": "Dec 15",
+          "title": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China",
+          "summary": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China. The comments come amid congressional skepticism toward the Trump administration and Nvidia's handling of…",
+          "date": "Dec 16",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/chinas-xi-jinping-says-trump-told-him-the-u-s-could-export-more-computing-chips-to-china"
+        },
+        {
+          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "summary": "US envoys Kushner and Witkoff attended the largest Ukraine-Russia prisoner swap. Over 2,000 prisoners-of-war were exchanged between Tuesday and Wednesday in Belarus.",
+          "date": "Dec 16",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
