@@ -1,44 +1,44 @@
 {
-  "updated": "Dec 17, 2026 at 6:27 AM SGT",
+  "updated": "Dec 18, 2026 at 6:27 AM SGT",
   "sections": [
     {
       "id": "finance",
       "title": "Finance & Markets",
       "items": [
         {
-          "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-          "summary": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry. Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a…",
-          "date": "Dec 16",
+          "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+          "summary": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat. The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+          "date": "Dec 17",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html"
+          "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
         },
         {
-          "title": "Bond-market warnings about an economic slowdown are growing louder by the day",
-          "summary": "Bond-market warnings about an economic slowdown are growing louder by the day. Credit spreads are pushing higher, as pain in markets spreads beyond stocks. (Dec 16)",
-          "date": "Dec 16",
+          "title": "Census data flashes a warning for Social Security and healthcare",
+          "summary": "Census data flashes a warning for Social Security and healthcare. An aging America faces a double threat from the first net drop in migration since the 1930s.",
+          "date": "Dec 17",
           "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories"
+          "url": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories"
         },
         {
-          "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
-          "summary": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year. The S&P 500 is down around 5% so far this month. (Dec 16)",
-          "date": "Dec 16",
+          "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
+          "summary": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO. Shares climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
+          "date": "Dec 17",
           "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories"
+          "url": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories"
         },
         {
-          "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-          "summary": "China's economy shows continued weakness in November as key economic indicators disappoint. China's investment slump continued in November, with key economic indicators faring worse than expected.…",
-          "date": "Dec 15",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
+          "title": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally",
+          "summary": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally. Options dealers are primed to help push stocks higher.",
+          "date": "Dec 17",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories"
         },
         {
-          "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-          "summary": "New York Fed President Williams points to more rate hikes, cites AI's impact. Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue…",
-          "date": "Dec 15",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+          "title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+          "summary": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record. The roots of the current inflation surge trace back to the Trump administration tariffs in 2025 and a spike…",
+          "date": "Dec 17",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories"
         }
       ]
     },
@@ -47,39 +47,39 @@
       "title": "AI & Tech",
       "items": [
         {
-          "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-          "summary": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools. US tech firms found Russian recruiters using their AI and social media tools. (Ars Technica)",
-          "date": "Dec 16",
+          "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+          "summary": "Apple and Micron announce $8.5 billion deal for American-made memory. Memory production for Apple's in-house modems is expected to begin in 2028.",
+          "date": "Dec 17",
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
+          "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/"
         },
         {
-          "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-          "summary": "Google’s hard stance on AI search in schools just cost it $1 billion. FTC gets Google to cave to parents’ demands on AI search in schools. (Ars Technica)",
-          "date": "Dec 16",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+          "title": "Why is the world so worried about China’s control of rare earths?",
+          "summary": "Why is the world so worried about China’s control of rare earths? Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine…",
+          "date": "Dec 17",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
         },
         {
-          "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-          "summary": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips. US president offered to export more semiconductors despite scrutiny over Nvidia scandal. (Ars Technica)",
-          "date": "Dec 16",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
-        },
-        {
-          "title": "OpenAI thinks AI agents need to get simpler",
-          "summary": "OpenAI thinks AI agents need to get simpler. The company reflects on the development phases of AI agents from ideation to the current push for simplification. (The Verge)",
-          "date": "Dec 16",
+          "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+          "summary": "People are going viral turning GPT-6.3 Astra into a surveillance machine. From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a…",
+          "date": "Dec 17",
           "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
         },
         {
-          "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-          "summary": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers. The Wikimedia Foundation must now pay more to operate 2,500 of its own servers. (Ars Technica)",
-          "date": "Dec 15",
+          "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+          "summary": "TikTok fined $2 billion—largest yet under strict EU tech law. TikTok plans to appeal the Digital Services Act ruling.",
+          "date": "Dec 17",
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
+          "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/"
+        },
+        {
+          "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+          "summary": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M. Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
+          "date": "Dec 17",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/"
         }
       ]
     },
@@ -88,39 +88,39 @@
       "title": "World News",
       "items": [
         {
-          "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch",
-          "summary": "Russia and Ukraine conducted their biggest prisoner swap of the war, exchanging 502 prisoners from each side in a deal overseen by U.S. envoys. The total released over two days exceeds 2,000.",
+          "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+          "summary": "New Epstein files bill becomes law after US Congress overrides Trump veto. The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials…",
+          "date": "Dec 17",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
+          "summary": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth. The verdict dealt a crushing blow to Duterte's presidential ambitions. She has been regarded as a…",
+          "date": "Dec 17",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth"
+        },
+        {
+          "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as U.S. envoys watch",
+          "summary": "Russia and Ukraine conduct their biggest prisoner swap of the war as U.S. envoys watch. Russia and Ukraine exchanged 502 prisoners from each side, bringing the total released in two days to just over…",
           "date": "Dec 16",
           "source": "PBS NewsHour",
           "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch"
         },
         {
-          "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-          "summary": "Four UN peacekeepers were killed by Israeli artillery fire in southern Syria. The Israeli military described the strike on a UN position in the Golan Heights as inadvertent.",
-          "date": "Dec 16",
+          "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+          "summary": "Israel's new government condemned for advancing plans for 3,000 settler homes. Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to…",
+          "date": "Dec 17",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Macron rebukes Trump over his Ukraine remarks as Zelenskyy seeks missile defense help in Paris",
-          "summary": "Macron rebuked Trump over his Ukraine remarks as Zelenskyy visited Paris seeking missile defense support. The trip follows Zelenskyy's exclusion from the Trump-hosted G20 summit.",
-          "date": "Dec 16",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/macron-rebukes-trump-over-his-ukraine-remarks-as-zelenskyy-seeks-missile-defense-help-in-paris"
-        },
-        {
-          "title": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China",
-          "summary": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China. The comments come amid congressional skepticism toward the Trump administration and Nvidia's handling of…",
-          "date": "Dec 16",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/chinas-xi-jinping-says-trump-told-him-the-u-s-could-export-more-computing-chips-to-china"
-        },
-        {
-          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-          "summary": "US envoys Kushner and Witkoff attended the largest Ukraine-Russia prisoner swap. Over 2,000 prisoners-of-war were exchanged between Tuesday and Wednesday in Belarus.",
-          "date": "Dec 16",
+          "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+          "summary": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says. The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+          "date": "Dec 17",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
