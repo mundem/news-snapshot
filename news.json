@@ -1,10 +1,24 @@
 {
-  "updated": "Dec 18, 2026 at 6:27 AM SGT",
+  "updated": "Dec 19, 2026 at 6:26 AM SGT",
   "sections": [
     {
       "id": "finance",
       "title": "Finance & Markets",
       "items": [
+        {
+          "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+          "summary": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates. Williams told CNBC that AI is creating demand in the economy that is driving up prices.",
+          "date": "Dec 18",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+        },
+        {
+          "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+          "summary": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’? The central bank's famous \"dot plot\" faces an uncertain future.",
+          "date": "Dec 18",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
+        },
         {
           "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
           "summary": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat. The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
@@ -13,32 +27,18 @@
           "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
         },
         {
-          "title": "Census data flashes a warning for Social Security and healthcare",
-          "summary": "Census data flashes a warning for Social Security and healthcare. An aging America faces a double threat from the first net drop in migration since the 1930s.",
-          "date": "Dec 17",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories"
+          "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+          "summary": "China's economy shows continued weakness in November as key economic indicators disappoint. China's investment slump continued in November, with key economic indicators faring worse than expected.",
+          "date": "Dec 15",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
         },
         {
-          "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
-          "summary": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO. Shares climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
-          "date": "Dec 17",
+          "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+          "summary": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards. Nvidia’s stock performance ranks second-to-last in a major chip index for the year.",
+          "date": "Dec 18",
           "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories"
-        },
-        {
-          "title": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally",
-          "summary": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally. Options dealers are primed to help push stocks higher.",
-          "date": "Dec 17",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories"
-        },
-        {
-          "title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
-          "summary": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record. The roots of the current inflation surge trace back to the Trump administration tariffs in 2025 and a spike…",
-          "date": "Dec 17",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories"
+          "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories"
         }
       ]
     },
@@ -47,39 +47,39 @@
       "title": "AI & Tech",
       "items": [
         {
-          "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
-          "summary": "Apple and Micron announce $8.5 billion deal for American-made memory. Memory production for Apple's in-house modems is expected to begin in 2028.",
-          "date": "Dec 17",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/"
-        },
-        {
-          "title": "Why is the world so worried about China’s control of rare earths?",
-          "summary": "Why is the world so worried about China’s control of rare earths? Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine…",
-          "date": "Dec 17",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
-        },
-        {
-          "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-          "summary": "People are going viral turning GPT-6.3 Astra into a surveillance machine. From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a…",
-          "date": "Dec 17",
+          "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+          "summary": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’. The company says its AI agents have generated tens of thousands of potential discoveries in biology and now needs human…",
+          "date": "Dec 18",
           "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
         },
         {
-          "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
-          "summary": "TikTok fined $2 billion—largest yet under strict EU tech law. TikTok plans to appeal the Digital Services Act ruling.",
-          "date": "Dec 17",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/"
+          "title": "The shocking methane math of the data center boom",
+          "summary": "The shocking methane math of the data center boom. In the race for AI computing power, major tech companies are relying on gas engines that could substantially increase emissions of the powerful…",
+          "date": "Dec 18",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
         },
         {
-          "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-          "summary": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M. Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
-          "date": "Dec 17",
+          "title": "State Department takes systems offline amid cybersecurity investigation",
+          "summary": "State Department takes systems offline amid cybersecurity investigation. The shutdown comes amid active exploitation of a critical Windows flaw. (Ars Technica)",
+          "date": "Dec 18",
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/"
+          "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
+        },
+        {
+          "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+          "summary": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a. An Australian retailer appears to have leaked details about Google's next midrange Pixel phone showing improvements.…",
+          "date": "Dec 18",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak"
+        },
+        {
+          "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+          "summary": "Here's the roadmap for Starship's first flight from Florida's Space Coast. Fueling tests, engine integration, static fires, and another transoceanic shipment await. (Ars Technica)",
+          "date": "Dec 18",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/"
         }
       ]
     },
@@ -88,39 +88,39 @@
       "title": "World News",
       "items": [
         {
-          "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-          "summary": "New Epstein files bill becomes law after US Congress overrides Trump veto. The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials…",
-          "date": "Dec 17",
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "summary": "Ukraine strikes Russian bridge to Crimea, Russia says. Train services were temporarily suspended, but the extent of the damage is unclear. (Dec 18)",
+          "date": "Dec 18",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
-          "summary": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth. The verdict dealt a crushing blow to Duterte's presidential ambitions. She has been regarded as a…",
-          "date": "Dec 17",
+          "title": "State Department disputes China's account of Trump's Taiwan remarks at dinner with Xi",
+          "summary": "State Department disputes China's account of Trump's Taiwan remarks at dinner with Xi. The remarks followed a dinner on Tuesday between Xi Jinping and Trump. (Dec 18)",
+          "date": "Dec 18",
           "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth"
+          "url": "https://www.pbs.org/newshour/politics/state-department-disputes-chinas-account-of-trumps-taiwan-remarks-at-dinner-with-xi"
+        },
+        {
+          "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+          "summary": "At least 15 migrants dead as dinghy hits rocks off Italian island. Eight of them were women and seven were children; 32 people were rescued. (Dec 18)",
+          "date": "Dec 18",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "German states back commission to assess possible ban on far-right AfD",
+          "summary": "German states back commission to assess possible ban on far-right AfD. Twelve of Germany's 16 states have backed the move to examine whether a ban would be possible. (Dec 18)",
+          "date": "Dec 18",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as U.S. envoys watch",
-          "summary": "Russia and Ukraine conduct their biggest prisoner swap of the war as U.S. envoys watch. Russia and Ukraine exchanged 502 prisoners from each side, bringing the total released in two days to just over…",
+          "summary": "Russia and Ukraine conduct their biggest prisoner swap of the war as U.S. envoys watch. They exchanged 502 prisoners from each side, bringing the total released in two days to just over 2,000. (Dec…",
           "date": "Dec 16",
           "source": "PBS NewsHour",
           "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch"
-        },
-        {
-          "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-          "summary": "Israel's new government condemned for advancing plans for 3,000 settler homes. Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to…",
-          "date": "Dec 17",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-          "summary": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says. The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-          "date": "Dec 17",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
