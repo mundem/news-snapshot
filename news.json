@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 19, 2026 at 6:26 AM SGT",
+  "updated": "Dec 20, 2026 at 6:23 AM SGT",
   "sections": [
     {
       "id": "finance",
@@ -27,18 +27,18 @@
           "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
         },
         {
+          "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+          "summary": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry. Two bank ETFs fell for 12 straight sessions as investors weighed a flattening Treasury yield curve…",
+          "date": "Dec 16",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html"
+        },
+        {
           "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
           "summary": "China's economy shows continued weakness in November as key economic indicators disappoint. China's investment slump continued in November, with key economic indicators faring worse than expected.",
           "date": "Dec 15",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
-        },
-        {
-          "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
-          "summary": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards. Nvidia’s stock performance ranks second-to-last in a major chip index for the year.",
-          "date": "Dec 18",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories"
         }
       ]
     },
@@ -47,39 +47,39 @@
       "title": "AI & Tech",
       "items": [
         {
-          "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-          "summary": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’. The company says its AI agents have generated tens of thousands of potential discoveries in biology and now needs human…",
-          "date": "Dec 18",
+          "title": "The year AI got better, and the backlash got worse",
+          "summary": "The year AI got better, and the backlash got worse. Verge senior AI reporter Hayden Field reviews the major developments and controversies in AI coverage for 2026. (The Verge)",
+          "date": "Dec 19",
           "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+          "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
         },
         {
           "title": "The shocking methane math of the data center boom",
-          "summary": "The shocking methane math of the data center boom. In the race for AI computing power, major tech companies are relying on gas engines that could substantially increase emissions of the powerful…",
+          "summary": "The shocking methane math of the data center boom. Tech companies racing for AI computing power are relying on gas engines that could substantially increase emissions of the potent greenhouse gas.…",
           "date": "Dec 18",
           "source": "MIT Technology Review",
           "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
         },
         {
-          "title": "State Department takes systems offline amid cybersecurity investigation",
-          "summary": "State Department takes systems offline amid cybersecurity investigation. The shutdown comes amid active exploitation of a critical Windows flaw. (Ars Technica)",
-          "date": "Dec 18",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
+          "title": "These 10 charts show what changed in AI in 2026",
+          "summary": "These 10 charts show what changed in AI in 2026. The technology has been used for massive cyberattacks, solving hard math problems, and even improving itself. (MIT Technology Review)",
+          "date": "Dec 17",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
         },
         {
-          "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-          "summary": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a. An Australian retailer appears to have leaked details about Google's next midrange Pixel phone showing improvements.…",
-          "date": "Dec 18",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak"
+          "title": "Trump aims to cement lax methane rules for oil and gas",
+          "summary": "Trump aims to cement lax methane rules for oil and gas. The administration hopes to end a long battle over emissions from oilfield infrastructure. (Ars Technica)",
+          "date": "Dec 19",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
         },
         {
-          "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-          "summary": "Here's the roadmap for Starship's first flight from Florida's Space Coast. Fueling tests, engine integration, static fires, and another transoceanic shipment await. (Ars Technica)",
+          "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+          "summary": "Chemists turn carbon dioxide from the air into recyclable plastic. During recycling, the carbon dioxide gets captured into a mineral. (Ars Technica)",
           "date": "Dec 18",
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/"
+          "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
         }
       ]
     },
@@ -88,39 +88,39 @@
       "title": "World News",
       "items": [
         {
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "summary": "Ukraine strikes Russian bridge to Crimea, Russia says. Train services were temporarily suspended, but the extent of the damage is unclear. (Dec 18)",
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "summary": "Romania accuses Russia of attacking three cargo ships in Nato country's waters. Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+          "date": "Dec 19",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "At G20, Trump and Europe publicly clash over Russia and Ukraine",
+          "summary": "At G20, Trump and Europe publicly clash over Russia and Ukraine. The U.S. and Europe publicly clash over Ukraine, as Russia challenges the NATO alliance.",
           "date": "Dec 18",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/video/compass-points/2026/12/at-g20-trump-and-europe-publicly-clash-over-russia-and-ukraine"
+        },
+        {
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "summary": "Ukraine strikes Russian bridge to Crimea, Russia says. Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+          "date": "Dec 19",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "State Department disputes China's account of Trump's Taiwan remarks at dinner with Xi",
-          "summary": "State Department disputes China's account of Trump's Taiwan remarks at dinner with Xi. The remarks followed a dinner on Tuesday between Xi Jinping and Trump. (Dec 18)",
-          "date": "Dec 18",
+          "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+          "summary": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response. Tedros Adhanom Ghebreyesus called on all sides to pause the fighting and open humanitarian corridors so health…",
+          "date": "Dec 19",
           "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/politics/state-department-disputes-chinas-account-of-trumps-taiwan-remarks-at-dinner-with-xi"
+          "url": "https://www.pbs.org/newshour/world/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response"
         },
         {
-          "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-          "summary": "At least 15 migrants dead as dinghy hits rocks off Italian island. Eight of them were women and seven were children; 32 people were rescued. (Dec 18)",
-          "date": "Dec 18",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "German states back commission to assess possible ban on far-right AfD",
-          "summary": "German states back commission to assess possible ban on far-right AfD. Twelve of Germany's 16 states have backed the move to examine whether a ban would be possible. (Dec 18)",
-          "date": "Dec 18",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as U.S. envoys watch",
-          "summary": "Russia and Ukraine conduct their biggest prisoner swap of the war as U.S. envoys watch. They exchanged 502 prisoners from each side, bringing the total released in two days to just over 2,000. (Dec…",
-          "date": "Dec 16",
+          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+          "summary": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office. Netanyahu, who led Israel's most nationalistic government ever, addressed the protest by livestream from a…",
+          "date": "Dec 19",
           "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch"
+          "url": "https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office"
         }
       ]
     }
