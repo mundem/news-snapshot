@@ -1,44 +1,44 @@
 {
-  "updated": "Dec 21, 2026 at 6:36 AM SGT",
+  "updated": "Dec 22, 2026 at 6:31 AM SGT",
   "sections": [
     {
       "id": "finance",
       "title": "Finance & Markets",
       "items": [
         {
+          "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+          "summary": "The House approved an export-controls package on AI chips after Senate approval, impacting Nvidia and the U.S.-China trade truce. (Dec 21)",
+          "date": "Dec 21",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories"
+        },
+        {
+          "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
+          "summary": "A joint venture between AT&T, Verizon and T-Mobile is partnering with AST SpaceMobile, boosting its stock as a rival to SpaceX in satellite technology. (Dec 21)",
+          "date": "Dec 21",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories"
+        },
+        {
+          "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+          "summary": "Alphabet’s stock rises after rapid-fire launches of Gemini Agent and new AI models, helping shift its 2026 narrative. (Dec 21)",
+          "date": "Dec 21",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories"
+        },
+        {
           "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-          "summary": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates. Williams told CNBC that AI is creating demand in the economy that is driving up prices. (Dec 18)",
+          "summary": "New York Fed President Williams says AI-driven inflation will likely require higher interest rates. (Dec 18)",
           "date": "Dec 18",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
         },
         {
-          "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-          "summary": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat. The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane. (Dec 17)",
-          "date": "Dec 17",
+          "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+          "summary": "The Fed is rethinking how it signals interest rates, with the future of its famous 'dot plot' now uncertain. (Dec 18)",
+          "date": "Dec 18",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
-        },
-        {
-          "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-          "summary": "China's economy shows continued weakness in November as key economic indicators disappoint. China's investment slump continued in November, with key economic indicators faring worse than expected.…",
-          "date": "Dec 15",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
-        },
-        {
-          "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-          "summary": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA. Demand holds whether AI spending accelerates, flattens or slows, because capable models stay…",
-          "date": "Dec 19",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories"
-        },
-        {
-          "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
-          "summary": "How Micron morphed into one of America’s biggest moneymakers — in three charts. Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year. (Dec 20)",
-          "date": "Dec 20",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories"
+          "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
         }
       ]
     },
@@ -47,39 +47,39 @@
       "title": "AI & Tech",
       "items": [
         {
-          "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-          "summary": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics. If verified, it would add to a string of recent AI-driven breakthroughs.",
-          "date": "Dec 20",
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "summary": "Anthropic introduced two new models, Claude Opus 5.6 and Claude Sonnet 5.6, described as smarter for coding and professional work. The release includes controversial restrictions on AI research.",
+          "date": "Dec 21",
           "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
-        },
-        {
-          "title": "These 10 charts show what changed in AI in 2026",
-          "summary": "These 10 charts show what changed in AI in 2026. The technology is being used to launch massive cyberattacks, solve hard math problems, and even improve itself.",
-          "date": "Dec 17",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
         },
         {
           "title": "The shocking methane math of the data center boom",
-          "summary": "The shocking methane math of the data center boom. In the race for AI computing power, tech companies are relying on gas engines that could substantially boost methane emissions.",
+          "summary": "In the race to secure AI computing power, major tech companies are relying on gas engines that could substantially increase emissions of methane, a powerful greenhouse gas.",
           "date": "Dec 18",
           "source": "MIT Technology Review",
           "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
         },
         {
-          "title": "Why is the world so worried about China’s control of rare earths?",
-          "summary": "Why is the world so worried about China’s control of rare earths? Leaders at the G20 summit discussed the topic alongside the war in Ukraine and AI governance.",
-          "date": "Dec 17",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
+          "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+          "summary": "Hackers accessed Coinbase customers' personal data, including names, birth dates, and government ID numbers, through a third-party identity verification provider. The company is warning affected…",
+          "date": "Dec 21",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix"
         },
         {
-          "title": "Trump aims to cement lax methane rules for oil and gas",
-          "summary": "Trump aims to cement lax methane rules for oil and gas. The administration hopes to end a long battle over emissions from oilfield infrastructure.",
-          "date": "Dec 19",
+          "title": "Why biologists sense an AI reckoning ahead",
+          "summary": "Biologists sense an AI reckoning ahead following Anthropic's release of more than 250 scientific papers and related AI developments.",
+          "date": "Dec 21",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+        },
+        {
+          "title": "Robots build solar farms as US solar power growth faces labor shortage",
+          "summary": "Robots are being used to build solar farms as the US faces a labor shortage in solar power growth. One robot can install 600 solar panels per day alongside a human coworker.",
+          "date": "Dec 21",
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
+          "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/"
         }
       ]
     },
@@ -88,39 +88,39 @@
       "title": "World News",
       "items": [
         {
-          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-          "summary": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says. Services across the bridge have been suspended as officials inspect the structure for damage.",
-          "date": "Dec 20",
+          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "summary": "US Congress passes AI chip export restrictions in wake of Nvidia scandal. Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for…",
+          "date": "Dec 21",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom",
-          "summary": "Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom. NATO and Western officials accuse Russia of waging a campaign of sabotage and disruption across Europe…",
-          "date": "Dec 20",
+          "title": "Pakistan says investigation links India and Afghanistan to mining camp attack that killed 8 hostages",
+          "summary": "Pakistan says investigation links India and Afghanistan to mining camp attack that killed 8 hostages. Pakistani officials shared transcripts of WhatsApp messages and played recordings of…",
+          "date": "Dec 21",
           "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-eastern-flank-as-new-challenges-loom"
+          "url": "https://www.pbs.org/newshour/world/pakistan-says-investigation-links-india-and-afghanistan-to-mining-camp-attack-that-killed-8-hostages"
         },
         {
-          "title": "Ecuador searches for the missing after heavy rains turbocharged by El Niño unleash deadly flooding",
-          "summary": "Ecuador searches for the missing after heavy rains turbocharged by El Niño unleash deadly flooding. At least nine people died on Friday in San Vicente after hours of continuous rainfall, overflowing…",
-          "date": "Dec 19",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-nino-unleash-deadly-flooding"
+          "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+          "summary": "Ukrainians in 'tormented city' see life upended by Russian strikes. Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly…",
+          "date": "Dec 21",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
-          "summary": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response. Tedros Adhanom Ghebreyesus called on all sides to pause the fighting and open humanitarian corridors so health…",
-          "date": "Dec 19",
+          "title": "Violence means Congo's Ebola outbreak could last at least until vaccine is ready, WHO chief says",
+          "summary": "Violence means Congo's Ebola outbreak could last at least until vaccine is ready, WHO chief says. Violence in eastern Congo has fueled the fastest-growing Ebola outbreak on record.",
+          "date": "Dec 21",
           "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response"
+          "url": "https://www.pbs.org/newshour/world/violence-means-congos-ebola-outbreak-could-last-at-least-until-vaccine-is-ready-who-chief-says"
         },
         {
-          "title": "At G20, Trump and Europe publicly clash over Russia and Ukraine",
-          "summary": "At G20, Trump and Europe publicly clash over Russia and Ukraine. The U.S. and Europe publicly clash over Ukraine, as Russia challenges the NATO alliance.",
-          "date": "Dec 18",
+          "title": "Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says",
+          "summary": "Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says. Rail traffic on the landmark bridge linking Russia to the illegally annexed Crimean Peninsula…",
+          "date": "Dec 21",
           "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/video/compass-points/2026/12/at-g20-trump-and-europe-publicly-clash-over-russia-and-ukraine"
+          "url": "https://www.pbs.org/newshour/world/rail-traffic-resumes-on-crimeas-kerch-bridge-a-day-after-ukrainian-attack-russian-official-says"
         }
       ]
     }
