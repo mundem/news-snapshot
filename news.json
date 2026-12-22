@@ -1,44 +1,44 @@
 {
-  "updated": "Dec 22, 2026 at 6:31 AM SGT",
+  "updated": "Dec 23, 2026 at 6:32 AM SGT",
   "sections": [
     {
       "id": "finance",
       "title": "Finance & Markets",
       "items": [
         {
-          "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-          "summary": "The House approved an export-controls package on AI chips after Senate approval, impacting Nvidia and the U.S.-China trade truce. (Dec 21)",
-          "date": "Dec 21",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories"
-        },
-        {
-          "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
-          "summary": "A joint venture between AT&T, Verizon and T-Mobile is partnering with AST SpaceMobile, boosting its stock as a rival to SpaceX in satellite technology. (Dec 21)",
-          "date": "Dec 21",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
-          "summary": "Alphabet’s stock rises after rapid-fire launches of Gemini Agent and new AI models, helping shift its 2026 narrative. (Dec 21)",
-          "date": "Dec 21",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories"
-        },
-        {
           "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-          "summary": "New York Fed President Williams says AI-driven inflation will likely require higher interest rates. (Dec 18)",
+          "summary": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates. Williams told CNBC that AI is creating demand in the economy that is driving up prices. (Dec 18)",
           "date": "Dec 18",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
         },
         {
           "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-          "summary": "The Fed is rethinking how it signals interest rates, with the future of its famous 'dot plot' now uncertain. (Dec 18)",
+          "summary": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’? The central bank's famous \"dot plot\" faces an uncertain future. (Dec 18)",
           "date": "Dec 18",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
+        },
+        {
+          "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
+          "summary": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession. Nvidia is “pressure testing” its succession planning and creating an “interim chief operating team.”…",
+          "date": "Dec 22",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories"
+        },
+        {
+          "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
+          "summary": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine. U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of…",
+          "date": "Dec 22",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories"
+        },
+        {
+          "title": "‘Jarring’ new forecast shows Social Security’s insolvency arriving even earlier in 2032, with deeper cuts",
+          "summary": "‘Jarring’ new forecast shows Social Security’s insolvency arriving even earlier in 2032, with deeper cuts. Benefits would be cut by 25%, or more than $500 a month. (Dec 22)",
+          "date": "Dec 22",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories"
         }
       ]
     },
@@ -47,39 +47,39 @@
       "title": "AI & Tech",
       "items": [
         {
-          "title": "Anthropic debuts new models with controversial restrictions on AI research",
-          "summary": "Anthropic introduced two new models, Claude Opus 5.6 and Claude Sonnet 5.6, described as smarter for coding and professional work. The release includes controversial restrictions on AI research.",
-          "date": "Dec 21",
+          "title": "Mathematicians challenge OpenAI to show its receipts",
+          "summary": "Mathematicians challenge OpenAI to show its receipts. OpenAI and Anthropic claim to have solved some of the biggest mathematics problems but appear reluctant to follow the field's rule to show their…",
+          "date": "Dec 22",
           "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
         },
         {
-          "title": "The shocking methane math of the data center boom",
-          "summary": "In the race to secure AI computing power, major tech companies are relying on gas engines that could substantially increase emissions of methane, a powerful greenhouse gas.",
-          "date": "Dec 18",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
-        },
-        {
-          "title": "Coinbase customers’ identity verification data was exposed in a data breach",
-          "summary": "Hackers accessed Coinbase customers' personal data, including names, birth dates, and government ID numbers, through a third-party identity verification provider. The company is warning affected…",
-          "date": "Dec 21",
+          "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+          "summary": "FTC sues Roblox for allegedly misleading parents about child safety. The FTC and two states sued Roblox and its CEO, accusing the company of deceptive trade practices regarding safety features for…",
+          "date": "Dec 22",
           "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix"
+          "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
         },
         {
-          "title": "Why biologists sense an AI reckoning ahead",
-          "summary": "Biologists sense an AI reckoning ahead following Anthropic's release of more than 250 scientific papers and related AI developments.",
-          "date": "Dec 21",
-          "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
-        },
-        {
-          "title": "Robots build solar farms as US solar power growth faces labor shortage",
-          "summary": "Robots are being used to build solar farms as the US faces a labor shortage in solar power growth. One robot can install 600 solar panels per day alongside a human coworker.",
-          "date": "Dec 21",
+          "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+          "summary": "Congress just made it a lot harder for Trump to keep his trade truce with China. Congress passed what it calls the strongest package of export controls of all time, which China has labeled as…",
+          "date": "Dec 22",
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/"
+          "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/"
+        },
+        {
+          "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+          "summary": "Google admits AI search is making ‘far fewer people’ visit websites. Google acknowledged that its AI search features are reducing traffic to the publishers and websites that provide the sourced…",
+          "date": "Dec 22",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+        },
+        {
+          "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+          "summary": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats. SpaceX declares its Starship vehicle operational and ready to scale, while acknowledging remaining limitations.",
+          "date": "Dec 22",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/"
         }
       ]
     },
@@ -88,39 +88,39 @@
       "title": "World News",
       "items": [
         {
-          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-          "summary": "US Congress passes AI chip export restrictions in wake of Nvidia scandal. Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for…",
-          "date": "Dec 21",
+          "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+          "summary": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda. Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+          "date": "Dec 22",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Pakistan says investigation links India and Afghanistan to mining camp attack that killed 8 hostages",
-          "summary": "Pakistan says investigation links India and Afghanistan to mining camp attack that killed 8 hostages. Pakistani officials shared transcripts of WhatsApp messages and played recordings of…",
-          "date": "Dec 21",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/pakistan-says-investigation-links-india-and-afghanistan-to-mining-camp-attack-that-killed-8-hostages"
-        },
-        {
-          "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-          "summary": "Ukrainians in 'tormented city' see life upended by Russian strikes. Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly…",
-          "date": "Dec 21",
+          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+          "summary": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire. The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic…",
+          "date": "Dec 22",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Violence means Congo's Ebola outbreak could last at least until vaccine is ready, WHO chief says",
-          "summary": "Violence means Congo's Ebola outbreak could last at least until vaccine is ready, WHO chief says. Violence in eastern Congo has fueled the fastest-growing Ebola outbreak on record.",
-          "date": "Dec 21",
+          "title": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+          "summary": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi. The U.S. has not claimed responsibility for the strike, which hit a car in Dhi Qar province on Monday.",
+          "date": "Dec 22",
           "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/violence-means-congos-ebola-outbreak-could-last-at-least-until-vaccine-is-ready-who-chief-says"
+          "url": "https://www.pbs.org/newshour/world/iran-blames-u-s-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi"
         },
         {
-          "title": "Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says",
-          "summary": "Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says. Rail traffic on the landmark bridge linking Russia to the illegally annexed Crimean Peninsula…",
-          "date": "Dec 21",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/rail-traffic-resumes-on-crimeas-kerch-bridge-a-day-after-ukrainian-attack-russian-official-says"
+          "title": "SpaceX makes historic double catch of Starship rocket",
+          "summary": "SpaceX makes historic double catch of Starship rocket. The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+          "date": "Dec 22",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+          "summary": "Serbia blast death toll rises to 20 as Russia continues to deny involvement. Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+          "date": "Dec 22",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
