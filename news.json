@@ -1,44 +1,44 @@
 {
-  "updated": "Dec 23, 2026 at 6:32 AM SGT",
+  "updated": "Dec 24, 2026 at 10:17 AM SGT",
   "sections": [
     {
       "id": "finance",
       "title": "Finance & Markets",
       "items": [
         {
+          "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+          "summary": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill. China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip…",
+          "date": "Dec 23",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories"
+        },
+        {
+          "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+          "summary": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks. A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food…",
+          "date": "Dec 23",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories"
+        },
+        {
           "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-          "summary": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates. Williams told CNBC that AI is creating demand in the economy that is driving up prices. (Dec 18)",
+          "summary": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates. Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up…",
           "date": "Dec 18",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
         },
         {
+          "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
+          "summary": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027. The artificial-intelligence company has returned to a $2 trillion valuation.",
+          "date": "Dec 23",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories"
+        },
+        {
           "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-          "summary": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’? The central bank's famous \"dot plot\" faces an uncertain future. (Dec 18)",
+          "summary": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’? The central bank's famous \"dot plot\" faces an uncertain future.",
           "date": "Dec 18",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
-        },
-        {
-          "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
-          "summary": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession. Nvidia is “pressure testing” its succession planning and creating an “interim chief operating team.”…",
-          "date": "Dec 22",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
-          "summary": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine. U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of…",
-          "date": "Dec 22",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories"
-        },
-        {
-          "title": "‘Jarring’ new forecast shows Social Security’s insolvency arriving even earlier in 2032, with deeper cuts",
-          "summary": "‘Jarring’ new forecast shows Social Security’s insolvency arriving even earlier in 2032, with deeper cuts. Benefits would be cut by 25%, or more than $500 a month. (Dec 22)",
-          "date": "Dec 22",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories"
         }
       ]
     },
@@ -47,39 +47,39 @@
       "title": "AI & Tech",
       "items": [
         {
-          "title": "Mathematicians challenge OpenAI to show its receipts",
-          "summary": "Mathematicians challenge OpenAI to show its receipts. OpenAI and Anthropic claim to have solved some of the biggest mathematics problems but appear reluctant to follow the field's rule to show their…",
-          "date": "Dec 22",
+          "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+          "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught, according to a new pair of reports from the company's…",
+          "date": "Dec 23",
           "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
         },
         {
-          "title": "FTC sues Roblox for allegedly misleading parents about child safety",
-          "summary": "FTC sues Roblox for allegedly misleading parents about child safety. The FTC and two states sued Roblox and its CEO, accusing the company of deceptive trade practices regarding safety features for…",
-          "date": "Dec 22",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
-        },
-        {
-          "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-          "summary": "Congress just made it a lot harder for Trump to keep his trade truce with China. Congress passed what it calls the strongest package of export controls of all time, which China has labeled as…",
-          "date": "Dec 22",
+          "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+          "summary": "Chip crunch expected to worsen in 2027 as Trump warns of \"large-scale trade war\". Feared China crackdown on rare earths could slow chip production globally.",
+          "date": "Dec 23",
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/"
+          "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
         },
         {
-          "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-          "summary": "Google admits AI search is making ‘far fewer people’ visit websites. Google acknowledged that its AI search features are reducing traffic to the publishers and websites that provide the sourced…",
-          "date": "Dec 22",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
-        },
-        {
-          "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
-          "summary": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats. SpaceX declares its Starship vehicle operational and ready to scale, while acknowledging remaining limitations.",
-          "date": "Dec 22",
+          "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+          "summary": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine. SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+          "date": "Dec 23",
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/"
+          "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+        },
+        {
+          "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+          "summary": "Starship's triumph in Texas this week is a victory for NASA, too. Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+          "date": "Dec 23",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/"
+        },
+        {
+          "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+          "summary": "Tesla delivers first steering-wheel-less Cybercab to private buyer. A Tesla Cybercab drove itself to a home in Austin, Texas in what the company is calling the first delivery of a fully driverless…",
+          "date": "Dec 23",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
         }
       ]
     },
@@ -88,39 +88,39 @@
       "title": "World News",
       "items": [
         {
-          "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-          "summary": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda. Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-          "date": "Dec 22",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+          "title": "Russia bombards Ukraine ahead of Christmas ceasefire",
+          "summary": "Russia and Ukraine appear to have begun a brief Christmas ceasefire. But not before Moscow launched waves of deadly strikes hours earlier, including in the capital.",
+          "date": "Dec 23",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire"
         },
         {
-          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-          "summary": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire. The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic…",
-          "date": "Dec 22",
+          "title": "US and China agree to extend trade truce by six months",
+          "summary": "US and China agree to extend trade truce by six months. The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+          "date": "Dec 24",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
-          "summary": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi. The U.S. has not claimed responsibility for the strike, which hit a car in Dhi Qar province on Monday.",
+          "title": "An hourslong Russian barrage ahead of a Christmas ceasefire kills 17 people in Ukraine",
+          "summary": "An hourslong Russian barrage ahead of a Christmas ceasefire kills 17 people in Ukraine. Ukrainian President Volodymyr Zelenskyy said Russia fired dozens of missiles and over 240 attack drones.",
+          "date": "Dec 23",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine"
+        },
+        {
+          "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+          "summary": "Finland says unmanned object shot down after crossing eastern border with Russia. Officials said the object was likely an unmanned aircraft or missile.",
+          "date": "Dec 23",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "North Korea's Kim calls for further expansion of nuclear forces in 2027",
+          "summary": "North Korea's Kim calls for further expansion of nuclear forces in 2027. North Korean leader Kim Jong Un vows to resist outside attempts to undermine its strategic position as a nuclear weapons state.",
           "date": "Dec 22",
           "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/iran-blames-u-s-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi"
-        },
-        {
-          "title": "SpaceX makes historic double catch of Starship rocket",
-          "summary": "SpaceX makes historic double catch of Starship rocket. The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-          "date": "Dec 22",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-          "summary": "Serbia blast death toll rises to 20 as Russia continues to deny involvement. Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-          "date": "Dec 22",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.pbs.org/newshour/world/north-koreas-kim-calls-for-further-expansion-of-nuclear-forces-in-2027"
         }
       ]
     }
