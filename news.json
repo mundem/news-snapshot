@@ -1,44 +1,44 @@
 {
-  "updated": "Dec 24, 2026 at 10:17 AM SGT",
+  "updated": "Dec 25, 2026 at 10:12 AM SGT",
   "sections": [
     {
       "id": "finance",
       "title": "Finance & Markets",
       "items": [
         {
-          "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-          "summary": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill. China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip…",
-          "date": "Dec 23",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories"
-        },
-        {
-          "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
-          "summary": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks. A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food…",
-          "date": "Dec 23",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories"
-        },
-        {
           "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-          "summary": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates. Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up…",
+          "summary": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates. Williams told CNBC that AI is creating demand in the economy that is driving up prices. (Dec 18)",
           "date": "Dec 18",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
         },
         {
-          "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
-          "summary": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027. The artificial-intelligence company has returned to a $2 trillion valuation.",
-          "date": "Dec 23",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories"
+          "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+          "summary": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat. The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane. (Dec 17)",
+          "date": "Dec 17",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
         },
         {
-          "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-          "summary": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’? The central bank's famous \"dot plot\" faces an uncertain future.",
-          "date": "Dec 18",
+          "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+          "summary": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Smaller firms are developing solutions to prevent breaches that target business software instead of just…",
+          "date": "Dec 23",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
+          "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html"
+        },
+        {
+          "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+          "summary": "China's economy shows continued weakness in November as key economic indicators disappoint. China's investment slump continued in November, with key economic indicators faring worse than expected.…",
+          "date": "Dec 15",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
+        },
+        {
+          "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+          "summary": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño. Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks…",
+          "date": "Dec 22",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html"
         }
       ]
     },
@@ -47,39 +47,39 @@
       "title": "AI & Tech",
       "items": [
         {
-          "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-          "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught, according to a new pair of reports from the company's…",
-          "date": "Dec 23",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
-        },
-        {
-          "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-          "summary": "Chip crunch expected to worsen in 2027 as Trump warns of \"large-scale trade war\". Feared China crackdown on rare earths could slow chip production globally.",
-          "date": "Dec 23",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
-        },
-        {
-          "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-          "summary": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine. SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-          "date": "Dec 23",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
-        },
-        {
-          "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-          "summary": "Starship's triumph in Texas this week is a victory for NASA, too. Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-          "date": "Dec 23",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/"
-        },
-        {
           "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-          "summary": "Tesla delivers first steering-wheel-less Cybercab to private buyer. A Tesla Cybercab drove itself to a home in Austin, Texas in what the company is calling the first delivery of a fully driverless…",
+          "summary": "Tesla delivers first steering-wheel-less Cybercab to private buyer in Austin, Texas, marking what the company calls the first delivery of a fully driverless vehicle to a consumer.",
           "date": "Dec 23",
           "source": "The Verge",
           "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
+        },
+        {
+          "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+          "summary": "OpenAI resumes testing its experimental EIM-1 model, which previously wrote poetry and held a wedding, under more restrictive conditions after it was paused due to internet access issues.",
+          "date": "Dec 24",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+        },
+        {
+          "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+          "summary": "A Dutch court ordered Meta to halt sales of its smart glasses in the Netherlands, ruling that the company failed to implement adequate safeguards to protect the privacy of bystanders.",
+          "date": "Dec 24",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+        },
+        {
+          "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+          "summary": "An unredacted court filing in a copyright lawsuit reveals Meta employees discussed how their AI models might drive traffic away from publishers whose content was used for training.",
+          "date": "Dec 24",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+        },
+        {
+          "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+          "summary": "A chip crunch is expected to worsen in 2027 as Trump warns of a \"large-scale trade war,\" with fears of a China crackdown on rare earths slowing global chip production.",
+          "date": "Dec 23",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
         }
       ]
     },
@@ -88,39 +88,39 @@
       "title": "World News",
       "items": [
         {
+          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+          "summary": "At least 19 people were killed in a suicide bombing at a funeral in Pakistan's Khyber Pakhtunkhwa province, with local media suggesting the death toll may rise further. (Dec 24)",
+          "date": "Dec 24",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "United Nations approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
+          "summary": "The United Nations approved Catherine Pollard, a Guyanese diplomat, as caretaker secretary-general after failing to select a leader for the first time since 1961. She will be the first woman to lead…",
+          "date": "Dec 24",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/united-nations-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961"
+        },
+        {
+          "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+          "summary": "Trump said he will sign a bipartisan bill curbing exports of advanced computer chips to countries such as China, after announcing an extension of the trade truce with Beijing. (Dec 24)",
+          "date": "Dec 24",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china"
+        },
+        {
           "title": "Russia bombards Ukraine ahead of Christmas ceasefire",
-          "summary": "Russia and Ukraine appear to have begun a brief Christmas ceasefire. But not before Moscow launched waves of deadly strikes hours earlier, including in the capital.",
+          "summary": "Russia launched waves of deadly strikes on Ukraine, including in the capital, with drones and ballistic missiles hours before a brief Christmas ceasefire began. (Dec 23)",
           "date": "Dec 23",
           "source": "PBS NewsHour",
           "url": "https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire"
         },
         {
-          "title": "US and China agree to extend trade truce by six months",
-          "summary": "US and China agree to extend trade truce by six months. The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+          "title": "Prominent Gaza doctor detained by Israel for 2 years as health deteriorates",
+          "summary": "A prominent Gaza doctor has been detained by Israel for two years as his health deteriorates. Since the war began, Israel has detained over 400 Gaza health workers, with dozens still in custody. (Dec…",
           "date": "Dec 24",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "An hourslong Russian barrage ahead of a Christmas ceasefire kills 17 people in Ukraine",
-          "summary": "An hourslong Russian barrage ahead of a Christmas ceasefire kills 17 people in Ukraine. Ukrainian President Volodymyr Zelenskyy said Russia fired dozens of missiles and over 240 attack drones.",
-          "date": "Dec 23",
           "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine"
-        },
-        {
-          "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-          "summary": "Finland says unmanned object shot down after crossing eastern border with Russia. Officials said the object was likely an unmanned aircraft or missile.",
-          "date": "Dec 23",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "North Korea's Kim calls for further expansion of nuclear forces in 2027",
-          "summary": "North Korea's Kim calls for further expansion of nuclear forces in 2027. North Korean leader Kim Jong Un vows to resist outside attempts to undermine its strategic position as a nuclear weapons state.",
-          "date": "Dec 22",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/north-koreas-kim-calls-for-further-expansion-of-nuclear-forces-in-2027"
+          "url": "https://www.pbs.org/newshour/show/prominent-gaza-doctor-detained-by-israel-for-2-years-as-health-deteriorates"
         }
       ]
     }
