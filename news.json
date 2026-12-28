@@ -1,10 +1,17 @@
 {
-  "updated": "Dec 27, 2026 at 9:13 AM SGT",
+  "updated": "Dec 28, 2026 at 9:57 AM SGT",
   "sections": [
     {
       "id": "finance",
       "title": "Finance & Markets",
       "items": [
+        {
+          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+          "summary": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings? The National Security Agency warned that AI’s ability to improve itself could overwhelm current security…",
+          "date": "Dec 28",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
+        },
         {
           "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
           "summary": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates. Williams told CNBC that AI is creating demand in the economy that is driving up prices. (Dec 18)",
@@ -20,25 +27,18 @@
           "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
         },
         {
-          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-          "summary": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings? The National Security Agency warned that AI’s ability to improve itself could overwhelm current security…",
-          "date": "Dec 26",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-          "summary": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Smaller firms are developing solutions to prevent breaches that target business software instead of just…",
-          "date": "Dec 23",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html"
-        },
-        {
           "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
           "summary": "China's economy shows continued weakness in November as key economic indicators disappoint. China's investment slump continued in November, with key economic indicators faring worse than expected.…",
           "date": "Dec 15",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
+        },
+        {
+          "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+          "summary": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’? The central bank's famous \"dot plot\" faces an uncertain future. (Dec 18)",
+          "date": "Dec 18",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
         }
       ]
     },
@@ -47,39 +47,39 @@
       "title": "AI & Tech",
       "items": [
         {
-          "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-          "summary": "A Dutch court ordered Meta to halt sales of its smart glasses in the Netherlands, ruling that the company failed to implement adequate safeguards to protect the privacy of bystanders.",
-          "date": "Dec 24",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
-        },
-        {
           "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-          "summary": "An unredacted court filing in a copyright lawsuit quotes Meta employees acknowledging that their AI models might drive traffic away from the publishers whose content was used for training.",
+          "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained…",
           "date": "Dec 24",
           "source": "The Verge",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
         },
         {
-          "title": "One company says Congress just gave it a green light for deep-sea mining",
-          "summary": "One company says the Trump administration has certified its plans for deep-sea mining, advancing a contentious debate over regulations for the practice.",
-          "date": "Dec 23",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
-        },
-        {
           "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-          "summary": "Facing congressional inquiries, SpaceX detailed its restrictions on Starlink use in Ukraine, stating that the Air Force agreed with limits on Ukrainian drone communications.",
+          "summary": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine. SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications. (Dec 23)",
           "date": "Dec 23",
           "source": "Ars Technica",
           "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
         },
         {
+          "title": "One company says Congress just gave it a green light for deep-sea mining",
+          "summary": "One company says Congress just gave it a green light for deep-sea mining. The Trump administration just certified one company's plans to mine the deep sea. (Dec 23)",
+          "date": "Dec 23",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
+        },
+        {
           "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-          "summary": "Rabbit has overhauled its R1 AI gadget with OS3 software, describing it as a \"rebirth\" and \"agentic\" update for the poorly received hardware.",
+          "summary": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul. Rabbit has updated the R1 with new software that it calls a \"rebirth\" for the poorly received hardware. (Dec 24)",
           "date": "Dec 24",
           "source": "The Verge",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+        },
+        {
+          "title": "AI is giving people an extreme case of future shock",
+          "summary": "AI is giving people an extreme case of future shock. A professor of history describes the disorienting effects of rapid AI advances on daily life and expectations. (Dec 24)",
+          "date": "Dec 24",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
         }
       ]
     },
@@ -88,39 +88,39 @@
       "title": "World News",
       "items": [
         {
-          "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-          "summary": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1. The 48-hour truce, the first of three planned with U.S. backing over the holidays, officially ended at 21:01 GMT on Friday.",
-          "date": "Dec 26",
+          "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+          "summary": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions. Both Russia and Ukraine have increasingly relied on long-range aerial strikes as movement along the front…",
+          "date": "Dec 27",
           "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1"
+          "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions"
         },
         {
-          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-          "summary": "Hezbollah's top military commander targeted in air strike, Israel says. It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+          "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+          "summary": "The number of confirmed Ebola cases in Congo tops 14,000, government says. The outbreak is caused by the rare Bundibugyo virus, for which there is no approved vaccine or specific treatment, but…",
+          "date": "Dec 27",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+        },
+        {
+          "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+          "summary": "Record Himalayan snow and rain raises threat of avalanches and landslides. At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.…",
           "date": "Dec 27",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months",
-          "summary": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months. The Israeli strike comes during growing domestic unrest in Lebanon, where Hezbollah has been engaged…",
-          "date": "Dec 26",
+          "title": "Trump targets Somali remittances in new national security move",
+          "summary": "Trump targets Somali remittances in new national security move. Trump's announcement comes a week after his administration moved to deport more than 4,000 Somali refugees, an action temporarily…",
+          "date": "Dec 27",
           "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months"
+          "url": "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move"
         },
         {
-          "title": "Congo's fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
-          "summary": "Congo's fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response. Efforts to contain the virus have been hampered by violence in mineral-rich eastern Congo.",
-          "date": "Dec 26",
+          "title": "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate",
+          "summary": "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate. CARICOM said its leadership was willing to act as an interlocutor to facilitate a constructive diplomatic…",
+          "date": "Dec 27",
           "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response"
-        },
-        {
-          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-          "summary": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile. Finland's defence minister said it took the \"suspected territorial violation\" seriously and an…",
-          "date": "Dec 26",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.pbs.org/newshour/world/as-tensions-between-the-u-s-and-cuba-escalate-group-of-caribbean-nations-offers-to-mediate"
         }
       ]
     }
