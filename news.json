@@ -1,44 +1,44 @@
 {
-  "updated": "Dec 30, 2026 at 10:28 AM SGT",
+  "updated": "Dec 31, 2026 at 10:13 AM SGT",
   "sections": [
     {
       "id": "finance",
       "title": "Finance & Markets",
       "items": [
         {
-          "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
-          "summary": "Dow and S&P 500 see their first ‘death crosses’ since April 2025. The ‘death cross’ is more often than not a lagging indicator but is still worth watching, analysts say. (Dec 30)",
+          "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+          "summary": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show. The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting. (CNBC)",
+          "date": "Dec 30",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+        },
+        {
+          "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+          "summary": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’. Top officials signaled they were willing to raise interest rates more aggressively. (MarketWatch)",
           "date": "Dec 30",
           "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories"
+          "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories"
         },
         {
-          "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
-          "summary": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled. After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown. (Dec…",
-          "date": "Dec 29",
+          "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+          "summary": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says. Annualized revenue run-rate for Palantir’s Mavin AI battlefield-management system has crossed $1…",
+          "date": "Dec 30",
           "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories"
+          "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories"
         },
         {
-          "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
-          "summary": "From AI bets to oil shocks: Turbulent 2026 in six charts. A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk…",
-          "date": "Dec 28",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html"
+          "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+          "summary": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’. Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in…",
+          "date": "Dec 30",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories"
         },
         {
-          "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-          "summary": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates. \"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most…",
-          "date": "Dec 28",
+          "title": "Prediction market traders are split on rate outlook for 2027",
+          "summary": "Prediction market traders are split on rate outlook for 2027. Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year. (CNBC)",
+          "date": "Dec 30",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
-        },
-        {
-          "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-          "summary": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates. Williams told CNBC that AI is creating demand in the economy that is driving up prices. (Dec 18)",
-          "date": "Dec 18",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+          "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
         }
       ]
     },
@@ -47,39 +47,39 @@
       "title": "AI & Tech",
       "items": [
         {
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "summary": "The FBI is investigating a cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. (The Verge)",
+          "date": "Dec 30",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        },
+        {
+          "title": "Trump signs ban on prediction market gambling involving war and death",
+          "summary": "Trump signs legislation widening bans on prediction market contracts involving war and death, affecting CFTC-registered platforms. (The Verge)",
+          "date": "Dec 30",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+        },
+        {
+          "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+          "summary": "Nvidia-funded neoclouds that provide compute for AI models face a tumultuous 2027 as the industry dynamic shifts. (The Verge)",
+          "date": "Dec 28",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+        },
+        {
           "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
-          "summary": "Trump’s strikes on Cuba put key energy shipping routes at risk. The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping…",
+          "summary": "Trump’s strikes on Cuban military facilities this week have put the security of major oil and gas shipping lanes at risk. (The Verge)",
           "date": "Dec 29",
           "source": "The Verge",
           "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
         },
         {
           "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-          "summary": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work. Alexandr Wang told startup founders that the AI his company and others are developing would \"obviously\"…",
+          "summary": "Meta’s AI chief Alexandr Wang predicted a post-AI society where humans don’t work, stating AI would obviously outrun human capabilities. (The Verge)",
           "date": "Dec 29",
           "source": "The Verge",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
-        },
-        {
-          "title": "A guide to Congress’ big plans for Big Tech",
-          "summary": "A guide to Congress’ big plans for Big Tech. Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation and will get a chance to put those plans into action come…",
-          "date": "Dec 29",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
-        },
-        {
-          "title": "PlayStation has been training AI on your personal data for months",
-          "summary": "PlayStation has been training AI on your personal data for months. Sony may have been using personal data from PlayStation accounts to train its AI systems despite informing users of the change only…",
-          "date": "Dec 29",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
-        },
-        {
-          "title": "2026 was the year that AI changed security forever",
-          "summary": "2026 was the year that AI changed security forever. The good, the bad, and the hype of AI's role in today's security regimens.",
-          "date": "Dec 28",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
         }
       ]
     },
@@ -88,39 +88,39 @@
       "title": "World News",
       "items": [
         {
-          "title": "U.S. stands by Cuba strikes as world leaders voice criticism at United Nations",
-          "summary": "U.S. stands by Cuba strikes as world leaders voice criticism at United Nations. The U.S. faced withering criticism for its attack on military facilities in Havana, with Cubans leading the…",
-          "date": "Dec 29",
+          "title": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
+          "summary": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision. A tense calm prevailed in Havana on Wednesday as Cubans prepared for the new year following the American…",
+          "date": "Dec 30",
           "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/show/u-s-stands-by-cuba-strikes-as-world-leaders-voice-criticism-at-united-nations"
+          "url": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision"
         },
         {
-          "title": "North Korean leader condemns U.S. over Cuba strike and vows to expand nuclear arsenal",
-          "summary": "North Korean leader condemns U.S. over Cuba strike and vows to expand nuclear arsenal. Kim Jong Un vowed to further expand his nuclear forces and permanently cement the country as a nuclear weapons…",
-          "date": "Dec 29",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal"
+          "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+          "summary": "Bishop says more than 30 Christians beheaded in Mozambique. The latest attacks have drawn condemnation from countries around the world.",
+          "date": "Dec 31",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-          "summary": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting. UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "summary": "Second 48-hour ceasefire between Ukraine and Russia takes effect. The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
           "date": "Dec 30",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Why has the US struck Cuba and what do we know so far?",
-          "summary": "Why has the US struck Cuba and what do we know so far? Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-          "date": "Dec 29",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Russia and Ukraine set to swap 700 more POWs this week",
-          "summary": "Russia and Ukraine set to swap 700 more POWs this week. The exchange is planned for Wednesday following the largest exchange of the nearly 5-year-old war in mid-December.",
-          "date": "Dec 29",
+          "title": "UN enters 2027 in uncharted waters with a caretaker chief and deeply divided major powers",
+          "summary": "UN enters 2027 in uncharted waters with a caretaker chief and deeply divided major powers. The United Nations rumbles into 2027 navigating unexplored waters, led by a caretaker secretary-general for…",
+          "date": "Dec 30",
           "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week"
+          "url": "https://www.pbs.org/newshour/world/un-enters-2027-in-uncharted-waters-with-a-caretaker-chief-and-deeply-divided-major-powers"
+        },
+        {
+          "title": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
+          "summary": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan. An annual Pentagon assessment says China's military increased its pace of operations around Taiwan and…",
+          "date": "Dec 30",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan"
         }
       ]
     }
