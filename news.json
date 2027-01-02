@@ -1,44 +1,44 @@
 {
-  "updated": "Jan 1, 2027 at 10:29 AM SGT",
+  "updated": "Jan 2, 2027 at 10:27 AM SGT",
   "sections": [
     {
       "id": "finance",
       "title": "Finance & Markets",
       "items": [
         {
+          "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+          "summary": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran. Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the…",
+          "date": "Jan 2",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories"
+        },
+        {
           "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-          "summary": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes from the Dec. 8-9 meeting show. (Dec 30)",
+          "summary": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show. The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
           "date": "Dec 30",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
         },
         {
-          "title": "Prediction market traders are split on rate outlook for 2027",
-          "summary": "Prediction market traders are split on rate outlook for 2027, seeing similar odds for 25, 50 or 75 basis point hikes next year. (Dec 31)",
-          "date": "Dec 30",
+          "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+          "summary": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates. \"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most…",
+          "date": "Dec 28",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
+          "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
         },
         {
-          "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-          "summary": "Nvidia’s stock just had its worst year since 2022. Analysts are betting on a big 2027 comeback despite competition and scandal concerns. (Dec 31)",
-          "date": "Dec 31",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories"
+          "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+          "summary": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates. Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up…",
+          "date": "Dec 18",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
         },
         {
-          "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-          "summary": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027, with one economist warning something is going to crack. (Dec 31)",
-          "date": "Dec 31",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories"
-        },
-        {
-          "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-          "summary": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better. (Dec 31)",
-          "date": "Dec 31",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories"
+          "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+          "summary": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat. The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+          "date": "Dec 17",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
         }
       ]
     },
@@ -47,39 +47,39 @@
       "title": "AI & Tech",
       "items": [
         {
-          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-          "summary": "The FBI is investigating a cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. (The Verge)",
-          "date": "Dec 30",
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform Sift for more than two years.",
+          "date": "Jan 1",
           "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
         },
         {
-          "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-          "summary": "Nvidia funded an explosion of AI companies — now it might leave them hanging. Neoclouds that buy Nvidia chips and rent compute to AI developers are poised for a tumultuous 2027. (The Verge)",
-          "date": "Dec 28",
+          "title": "Meet the new tech laws of 2027",
+          "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more.",
+          "date": "Dec 23",
           "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+          "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
         },
         {
           "title": "2026’s biggest power play",
-          "summary": "At the start of 2026, Meta's new AI data center in rural Louisiana was expected to consume triple the electricity annually that the City of New Orleans uses. (The Verge)",
+          "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses.",
           "date": "Dec 31",
           "source": "The Verge",
           "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
         },
         {
-          "title": "Trump signs ban on prediction market gambling involving war and death",
-          "summary": "Trump signs ban on prediction market gambling involving war and death, widening restrictions on contracts for CFTC-registered prediction markets. (The Verge)",
-          "date": "Dec 30",
+          "title": "Google raises Pixel 11 prices by up to $350",
+          "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099.",
+          "date": "Jan 1",
           "source": "The Verge",
-          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+          "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
         },
         {
-          "title": "The Trump Administration doesn't have a science policy; it has four",
-          "summary": "The Trump Administration doesn't have a science policy; it has four. The administration's approach to science is even more confused than it needs to be. (Ars Technica)",
-          "date": "Dec 30",
+          "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+          "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+          "date": "Jan 1",
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/"
+          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
         }
       ]
     },
@@ -88,39 +88,39 @@
       "title": "World News",
       "items": [
         {
-          "title": "At least 60 dead after avalanche buries Kashmir village",
-          "summary": "At least 60 dead after avalanche buries Kashmir village. The recovery of bodies is proving difficult because of extreme weather conditions, a minister has said. (Jan 1)",
+          "title": "Live updates: U.S., Israel launch new strikes against Iran",
+          "summary": "Live updates: U.S., Israel launch new strikes against Iran. President Donald Trump said Friday that the U.S. and Israel have launched new joint strikes against Iran, marking a return to major…",
+          "date": "Jan 1",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran"
+        },
+        {
+          "title": "U.S., Israel launch heavy strikes on Iran as Trump says its Revolutionary Guard is a 'cancer' and 'must be eradicated'",
+          "summary": "U.S., Israel launch heavy strikes on Iran as Trump says its Revolutionary Guard is a 'cancer' and 'must be eradicated'. The strikes mark a return to major operations after a monthslong lull in the…",
+          "date": "Jan 1",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up"
+        },
+        {
+          "title": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
+          "summary": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move. President Donald Trump raised tariffs on cars imported from Canada on Thursday, in the latest round of a trade war the…",
+          "date": "Jan 1",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move"
+        },
+        {
+          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+          "summary": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say. There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
           "date": "Jan 1",
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
-          "summary": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners. The war will mark its fifth anniversary in February with no sign the fighting is coming to an end, despite…",
-          "date": "Dec 31",
+          "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+          "summary": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations. Russian attacks across Ukraine killed six people and wounded 15 despite a U.S.-brokered ceasefire to mark…",
+          "date": "Jan 1",
           "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners"
-        },
-        {
-          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "summary": "Trump raises US auto tariffs on Canada in trade war escalation. Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China. (Dec 31)",
-          "date": "Dec 31",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Xi calls on more people in Taiwan to join 'reunification' cause in New Year message",
-          "summary": "Xi calls on more people in Taiwan to join 'reunification' cause in New Year message. Chinese President Xi Jinping did not elaborate on a timeline or his plans for Taiwan, a self-ruled island Beijing…",
-          "date": "Dec 31",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message"
-        },
-        {
-          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-          "summary": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes. Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a…",
-          "date": "Dec 31",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.pbs.org/newshour/world/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations"
         }
       ]
     }
